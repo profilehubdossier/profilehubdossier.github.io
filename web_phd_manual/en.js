@@ -50,8 +50,8 @@ window.MANUAL_TEXT = {
 
   footer: {
     support: "Support:",
-    email: "profilehubdossier@gmail.com",
-    copy: "© 2026 Fryinocean, Profile Hub Dossier"
+    email: "support@profilehubdossier.com",
+    copy: "© 2026 Profile Hub Dossier"
   },
 
   sections: [
