@@ -16,9 +16,7 @@
 
 window.MANUAL_TEXT = {
   lang: "en",
-
-  // The Homepage button. Leave "" until you have a real domain, then put the app home page address here.
-  homeUrl: "",
+  homeUrl: "https://profilehubdossier.com/",
 
   page: {
     docTitle: "User manual | Profile Hub Dossier",
