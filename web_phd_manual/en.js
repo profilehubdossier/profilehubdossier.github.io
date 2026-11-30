@@ -325,9 +325,10 @@ window.MANUAL_TEXT = {
                 }
               ]
             },
-            { type: "sub", text: "Appointment Report cards" },
+            { type: "sub", text: "Appointment Report cards", indent: true },
             {
               type: "list",
+              indent: true,
               items: [
                 "**Report for All contacts:** each card shows the client name (bold) on the left, the date and time in the middle, and \"Artist: name\" on the right when there is one. Under it you see Status, Deposit, Total Fees and Balance Due, then the style panel (name, items, cost and an arrow to open the items). Cards are sorted by client name A-Z, then newest first.",
                 "**Report for one contact:** the same card without the client name. The date and time are on the left and the artist is on the right.",
@@ -336,9 +337,10 @@ window.MANUAL_TEXT = {
                 "**Show more:** with more than 5 appointments, only 5 show and a button says \"Show more (n) +\". Tap it to see all of them. It then becomes \"Show less -\"."
               ]
             },
-            { type: "sub", text: "Filter & Sort" },
+            { type: "sub", text: "Filter & Sort", indent: true },
             {
               type: "list",
+              indent: true,
               items: [
                 "Tap the Filter & Sort button above the cards. A popup opens with Business Type, Status, Artist (the artists used, plus No Artist) and Sort.",
                 "Tap chips to pick one or several. Tap Done to apply, or Reset to clear everything. Tapping outside the popup closes it with no change.",
