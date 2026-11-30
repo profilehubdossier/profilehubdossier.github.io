@@ -57,7 +57,7 @@
   nav a.cta:hover{ background:#6a47ad; text-decoration:none; }
 
   /* ---------- hero ---------- */
-  .hero{ padding:44px 0 16px; background:linear-gradient(180deg,var(--hero-top) 0%,var(--bg) 100%); }
+  .hero{ padding:44px 0 30px; background:linear-gradient(180deg,var(--hero-top) 0%,var(--bg) 100%); }
   .eyebrow{
     margin:0 0 .6em; font-size:.8rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent-deep);
   }
@@ -121,19 +121,6 @@
   .bar button{ appearance:none; border:0; background:transparent; padding:9px 4px; cursor:pointer; }
   .bar button span{ display:block; width:22px; height:6px; border-radius:999px; background:var(--line); transition:width .25s, background .25s; }
   .bar button[aria-current="true"] span{ width:34px; background:var(--accent); }
-
-  /* ---------- trust strip ---------- */
-  .trust{ padding:8px 0 30px; }
-  .trust ul{ list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; justify-content:center; gap:10px 14px; }
-  .trust li{
-    display:flex; align-items:center; gap:8px; padding:8px 16px; border-radius:999px;
-    background:var(--card); border:1px solid var(--line); font-size:.92rem; font-weight:600; color:var(--ink);
-    box-shadow:var(--shadow);
-  }
-  .trust li::before{
-    content:"\2713"; display:inline-flex; align-items:center; justify-content:center;
-    width:20px; height:20px; border-radius:50%; background:var(--accent); color:#fff; font-size:.72rem; font-weight:700;
-  }
 
   /* ---------- sections ---------- */
   section{ padding:56px 0; }
@@ -291,7 +278,7 @@
               <ul>
                 <li>We do not sell, rent, or trade your data.</li>
                 <li>We do not show ads.</li>
-                <li>No advertising or analytics trackers in the web app.</li>
+                <li>No third-party advertising trackers, behavioral analytics, or session-recording tools.</li>
                 <li>We do not access your camera, microphone, or location.</li>
               </ul>
             </div>
@@ -319,17 +306,6 @@
       </div>
     </div>
   </section>
-
-  <div class="trust">
-    <div class="wrap">
-      <ul>
-        <li>You own your file</li>
-        <li>No ads</li>
-        <li>No trackers</li>
-        <li>Your data is never sold</li>
-      </ul>
-    </div>
-  </div>
 
   <section class="band">
     <div class="wrap">
@@ -424,7 +400,7 @@
           <ul class="checks">
             <li>Cosmetic, Moneyflow and Education profiles</li>
             <li>Add, Edit, Summary and Manage</li>
-            <li>14-day free trial, card required</li>
+            <li>14-day free trial, payment method required</li>
           </ul>
           <a class="qbtn" href="https://app.profilehubdossier.com">Get started</a>
         </div>
@@ -436,13 +412,13 @@
             <li>For cosmetic professionals</li>
             <li>Everything in Base, plus appointments, appointment reports and business invoices for the Cosmetic profile</li>
             <li>Cosmetic Style Transfer: export and import</li>
-            <li>14-day free trial, card required</li>
+            <li>14-day free trial, payment method required</li>
           </ul>
           <a class="qbtn" href="https://app.profilehubdossier.com">Get started</a>
         </div>
       </div>
       <p class="fine">
-        The free trial lasts 14 days and needs a card. You are not charged during the trial; the first charge happens when it ends. Plans renew monthly until you cancel. You can cancel any time, and your plan stays active until the end of the month you already paid for. No refund for a month already paid. When a trial or subscription ends, you can still open your file and use the Summary view.
+        The free trial lasts 14 days and requires a payment method. You are not charged during the trial; the first charge happens when it ends. Plans renew monthly until you cancel. You can cancel any time, and your plan stays active until the end of the month you already paid for. No refund for a month already paid. When a trial or subscription ends, you can still open your file and use the Summary view.
         Prices are in US dollars and are subject to change; the price shown at checkout is the price you pay. Taxes may apply, and your bank or card company may charge currency conversion fees. Payments are processed by Stripe.
       </p>
     </div>
@@ -456,7 +432,7 @@
       </div>
       <details>
         <summary>What do I get with the free trial?</summary>
-        <p>14 days of the plan you pick, Base or Business, with everything that plan includes. A card is required, you are not charged during the trial, and the first charge happens when it ends unless you cancel.</p>
+        <p>14 days of the plan you pick, Base or Business, with everything that plan includes. A payment method is required, you are not charged during the trial, and the first charge happens when it ends unless you cancel.</p>
       </details>
       <details>
         <summary>How do I cancel?</summary>
