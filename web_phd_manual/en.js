@@ -150,7 +150,7 @@ window.MANUAL_TEXT = {
             }
           ]
         },
-                { type: "p", text: "Cancel closes the message and you stay in the app." },
+        { type: "p", text: "Cancel closes the message and you stay in the app." },
         { type: "p", text: "Please save your changes before you reload the browser page. In some cases, reloading the page shows the file choose page again, and unsaved changes are lost." },
 
         { type: "sub", text: "Your files" },
@@ -185,7 +185,7 @@ window.MANUAL_TEXT = {
           type: "list",
           items: [
             "A message that asks you to choose disappears by itself after 3 to 5 seconds.",
-            "The calendar at the top of the home page sets the date range for Edit, Summary and Manage.",
+            "The calendar at the top of the home page sets the date range for Edit, Summary, Manage and Report.",
             "A file password only protects your main database file. Your calendar (.ics) and invoice (.pdf) files are not protected.", // new
             "You cannot change or remove the password in this version, so choose one you will remember.", // new
             "We cannot recover a forgotten password, and the file cannot be opened without it." // new
@@ -198,25 +198,25 @@ window.MANUAL_TEXT = {
           text: "We work hard to protect your privacy. Your records live in a file on your own device, not on our servers. That is why there are a few extra steps: download your file, keep your newest file, and delete the ics files after you add them to your calendar."
         },
 
-         {
-      type: "accordion",
-      icon: "tune",
-      title: "Advanced use",
-      sub: "Moving files and using more than one device",
-      gate: true, // new: shows the warning popup before it opens
-      blocks: [
         {
-          type: "list",
-          items: [
-            "You can copy your main database file to another device. But there must always be only **ONE** newest main database file.",
-            "Before you use any device, check the date and time in the file name (for example 20261010_170833) and the modified date in your folder. Open the newest one.",
-            "After you make changes on the second device, copy the file back to the original device before you use the original device again.",
-            "Never use two devices at the same time, and never open an older copy. Changes in the newer file will be lost, and two files cannot be combined.",
-            "If your files get mixed up, we will do our best to help, but we cannot guarantee we can recover your data. Your data lives only on your own devices, not on our servers."
+          type: "accordion",
+          icon: "tune",
+          title: "Advanced use",
+          sub: "Moving files and using more than one device",
+          gate: true, // new: shows the warning popup before it opens
+          blocks: [
+            {
+              type: "list",
+              items: [
+                "You can copy your main database file to another device. But there must always be only **ONE** newest main database file.",
+                "Before you use any device, check the date and time in the file name (for example 20261010_170833) and the modified date in your folder. Open the newest one.",
+                "After you make changes on the second device, copy the file back to the original device before you use the original device again.",
+                "Never use two devices at the same time, and never open an older copy. Changes in the newer file will be lost, and two files cannot be combined.",
+                "If your files get mixed up, we will do our best to help, but we cannot guarantee we can recover your data. Your data lives only on your own devices, not on our servers."
+              ]
+            }
           ]
         }
-      ]
-    }
       ]
     },
 
@@ -313,12 +313,38 @@ window.MANUAL_TEXT = {
                 },
                 {
                   label: "Appointment (Business plan):",
-                  text: "Pick one date on the calendar to log the record. This is NOT the appointment date. Fill in the appointment info, then tap the Date Time box and pick the real appointment date and time from the popup calendar. Tap Save. Want an invoice? Tap the Invoice icon in the bottom sheet, pick the artist from the popup, check the preview, then tap Confirm. When you are done, tap X to download. If you changed records, added an appointment and made an invoice, three files download (see Your files in the General section)."
+                  text: "Pick one date on the calendar to log the record. This is NOT the appointment date. Fill in the appointment info, then tap the Date Time box and pick the real appointment date and time from the popup calendar. Tap Save. When you are done, tap X to download. If you changed records and added an appointment, two files download (see Your files in the General section)."
                 },
                 {
-                  label: "Appt Report (Business plan):",
-                  text: "Pick a date range on the calendar at the top of the home page. Appt Report uses every appointment whose date and time are inside that range, NOT the entry date. It shows your appointment activity (appointments, hours, service fees), reservation status (paid, pending, booked), fees and balance (travel fee, deposit, balance due), and a card for each appointment."
+                  label: "Invoice and Artist (Business plan):",
+                  text: "On the appointment page, after you fill in the date and time, tap Invoice next to Save. The Artist popup opens with a name box. Tap the empty box to see your contacts, with the artists you used before on top. The client is never in the list. Pick a name and tap Confirm, check the preview, then tap Confirm again. Tap Save to keep the artist with the appointment. When you open the Invoice later, it shows the same artist. Tap X to download the invoice file (see Your files in the General section)."
+                },
+                {
+                  label: "Appointment Report (Business plan):",
+                  text: "Pick a date range on the calendar at the top of the home page, then tap Report. The Appointment Report uses every appointment whose date and time are inside that range, NOT the entry date. At the top, a summary shows your appointment activity (appointments, hours, service fees), reservation status (paid, pending, booked) and fees and balance (travel fee, deposit, balance due). Under the summary, there is a card for each appointment."
                 }
+              ]
+            },
+            { type: "sub", text: "Appointment Report cards" },
+            {
+              type: "list",
+              items: [
+                "**Report for All contacts:** each card shows the client name (bold) on the left, the date and time in the middle, and \"Artist: name\" on the right when there is one. Under it you see Status, Deposit, Total Fees and Balance Due, then the style panel (name, items, cost and an arrow to open the items). Cards are sorted by client name A-Z, then newest first.",
+                "**Report for one contact:** the same card without the client name. The date and time are on the left and the artist is on the right.",
+                "**Deposit:** there is no Received on the card. If a client pays more later, edit the Deposit. The summary still counts Paid + Deposit.",
+                "**Cancelled:** cancelled appointments stay in the list, dimmed, under a Cancelled header. The Status card in the summary still counts them. If you pick only Cancelled in the Status filter, the Cancelled header is hidden, because it would repeat.",
+                "**Show more:** with more than 5 appointments, only 5 show and a button says \"Show more (n) +\". Tap it to see all of them. It then becomes \"Show less -\"."
+              ]
+            },
+            { type: "sub", text: "Filter & Sort" },
+            {
+              type: "list",
+              items: [
+                "Tap the Filter & Sort button above the cards. A popup opens with Business Type, Status, Artist (the artists used, plus No Artist) and Sort.",
+                "Tap chips to pick one or several. Tap Done to apply, or Reset to clear everything. Tapping outside the popup closes it with no change.",
+                "The summary at the top never changes. When a filter is on, a line shows \"Showing X of Y\" with a Reset button.",
+                "Sort options: Date (newest first), Contact (A-Z, All report only), Total Fees, Balance Due and Deposit (high to low).",
+                "Tap the picked Sort chip again to reverse it. A small hint tells you which way it goes. Empty values always go last."
               ]
             }
           ]
@@ -589,9 +615,31 @@ window.MANUAL_TEXT = {
               type: "steps",
               items: [
                 "Tap the person setting icon {icon:person}, then tap Admin {icon:admin}, then tap Manage subscription {icon:manageSub}.",
-                "Under the title, you can see your {link:subStatus}, such as when your plan ends.",
+                "Under the title, you can see your {link:subStatus}, such as when your trial or plan ends.",
                 "You are taken to a Stripe page. This can take a moment, depending on your connection, so please wait.",
-                "Pick Apple Pay or Google Pay if your device offers it, or {link:cardPay}."
+                "On the Stripe page you can see your invoices, update your payment method, switch your plan or cancel."
+              ]
+            },
+            { type: "sub", text: "Plans and free trial" },
+            {
+              type: "list",
+              items: [
+                "There are two plans, Base and Business. Business adds appointments, the Appointment Report and Export / Import.",
+                "Both plans start with a 14-day free trial. You add a card to start it, but nothing is charged during the trial. The first charge happens when the trial ends.",
+                "Each account gets one free trial. If you cancel and come back later, you pay from the start.",
+                "At checkout, pick Apple Pay or Google Pay if your device offers it, or {link:cardPay}.",
+                "When your trial or plan ends, you can still use Summary for every profile. Everything else comes back when you subscribe again."
+              ]
+            },
+            { type: "sub", text: "Change or cancel" },
+            {
+              type: "list",
+              items: [
+                "Switch from Base to Business: it starts right away, and you pay a prorated amount for the rest of the month.",
+                "Switch from Business to Base: it starts at the end of the month you paid for. You keep the Business features until then.",
+                "Cancel: your plan keeps working until the end of the month you paid for, then only Summary is available.",
+                "We do not refund a month that is already paid.",
+                "If a payment fails, a popup shows when you sign in. Tap Confirm to fix your card on the Stripe page, or tap Cancel to continue with Summary only. After about 2 weeks without a successful payment, your plan ends."
               ]
             }
           ]
