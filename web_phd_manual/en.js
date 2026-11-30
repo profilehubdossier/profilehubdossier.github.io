@@ -317,7 +317,7 @@ window.MANUAL_TEXT = {
                 },
                 {
                   label: "Invoice and Artist (Business plan):",
-                  text: "On the appointment page, after you fill in the date and time, tap Invoice next to Save. The Artist popup opens with a name box. Tap the empty box to see your contacts, with the artists you used before on top. The client is never in the list. Pick a name and tap Confirm, check the preview, then tap Confirm again. Tap Save to keep the artist with the appointment. When you open the Invoice later, it shows the same artist. Tap X to download the invoice file (see Your files in the General section)."
+                  text: "On the Appointment/Booking page, once you’ve locked in the date and time, tap Invoice next to Save. The Artist pop-up will appear. Tap the empty field to view your Pro Roster (your most-booked artists will appear at the top; clients are excluded from this list). Select your artist and tap Confirm, review the invoice preview, and tap Confirm again. Be sure to tap Save to link the artist to the booking. Whenever you pull up the invoice later, that assigned artist will remain attached. Tap X to download the invoice PDF."
                 },
                 {
                   label: "Appointment Report (Business plan):",
@@ -332,7 +332,7 @@ window.MANUAL_TEXT = {
               items: [
                 "**Report for All contacts:** each card shows the client name (bold) on the left, the date and time in the middle, and \"Artist: name\" on the right when there is one. Under it you see Status, Deposit, Total Fees and Balance Due, then the style panel (name, items, cost and an arrow to open the items). Cards are sorted by client name A-Z, then newest first.",
                 "**Report for one contact:** the same card without the client name. The date and time are on the left and the artist is on the right.",
-                "**Deposit:** there is no Received on the card. If a client pays more later, edit the Deposit. The summary still counts Paid + Deposit.",
+                "**Deposit:** Please update the Deposit whenever a client pays in multiple installments over time (such as an initial retainer, 1st payment, 2nd payment, etc.). Logging each partial payment ensures your Deposit, Balance Due, and business records stay completely accurate.",
                 "**Cancelled:** cancelled appointments stay in the list, dimmed, under a Cancelled header. The Status card in the summary still counts them. If you pick only Cancelled in the Status filter, the Cancelled header is hidden, because it would repeat.",
                 "**Show more:** with more than 5 appointments, only 5 show and a button says \"Show more (n) +\". Tap it to see all of them. It then becomes \"Show less -\"."
               ]
