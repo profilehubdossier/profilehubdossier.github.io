@@ -186,7 +186,7 @@ h3.sub { margin: 28px 0 10px; font-size: 1.05rem; color: var(--accent-text); }
 
 .list { margin: 0 0 12px; padding-left: 20px; }
 .list li { margin-bottom: 0.5em; }
-
+h3.sub.indent, .list.indent { margin-left: 70px; }
 /* the privacy note: a smaller card, centered, with everything centered inside.
    92% of the width on phones, never wider than 720px. The text goes to the next line by itself. */
 .note {
