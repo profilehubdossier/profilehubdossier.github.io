@@ -238,7 +238,7 @@
     var i;
     switch (b.type) {
       case "sub":
-        return el("h3", "sub", b.text);
+        return el("h3", "sub" + (b.indent ? " indent" : ""), b.text);
 
       case "p": {
         var p = el("p", "txt");
@@ -263,7 +263,7 @@
       }
 
       case "list": {
-        var ul = el("ul", "list");
+        var ul = el("ul", "list" + (b.indent ? " indent" : ""));
         b.items.forEach(function (t) {
           var li = el("li");
           li.appendChild(richText(t));
