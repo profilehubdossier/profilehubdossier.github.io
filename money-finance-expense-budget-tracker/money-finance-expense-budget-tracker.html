@@ -4,50 +4,133 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profile Hub Dossier - The Essential Money-Finance Expense & Budget Tracker</title>
-    <link rel="canonical" href="https://profilehubdossier.github.io/money-finance-expense-budget-tracker/money-finance-expense-budget-tracker.html">
+    <meta name="description" content="Track daily spending, assign costs to the people in your life, and see your top stores and items in one private, local-first money tracker. On iPhone and web.">
+    <link rel="canonical" href="https://profilehubdossier.com/money-finance-expense-budget-tracker/money-finance-expense-budget-tracker.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Profile Hub Dossier - The Essential Money-Finance Expense & Budget Tracker">
+    <meta property="og:description" content="Track daily spending, assign costs to the people in your life, and see your top stores and items in one private, local-first money tracker. On iPhone and web.">
+    <meta property="og:url" content="https://profilehubdossier.com/money-finance-expense-budget-tracker/money-finance-expense-budget-tracker.html">
+    <meta property="og:site_name" content="Profile Hub Dossier">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="robots" content="index, follow">
+
+    <!-- ============================================================
+         JSON-LD: Article + SoftwareApplication (here) + FAQPage (bottom)
+         When the Apple app content is removed (about 3 months), also delete:
+           - the Apple offer in SoftwareApplication
+           - the "iPhone app" sentences inside the FAQPage answers
+           - "iOS" in operatingSystem
+    ============================================================= -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Profile Hub Dossier - The Essential Money-Finance Expense & Budget Tracker",
+      "description": "Track daily spending, assign costs to the people in your life, and see your top stores and items in one private, local-first money tracker.",
+      "author": { "@type": "Organization", "name": "Profile Hub Dossier" },
+      "publisher": { "@type": "Organization", "name": "Profile Hub Dossier" },
+      "mainEntityOfPage": "https://profilehubdossier.com/money-finance-expense-budget-tracker/money-finance-expense-budget-tracker.html",
+      "dateModified": "2026-12-01"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Profile Hub Dossier",
+      "alternateName": "PHD",
+      "url": "https://profilehubdossier.com/",
+      "applicationCategory": "modularstyleApplication",
+      "operatingSystem": "iOS, Web browser",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "iPhone app: PHD Pro (yearly)",
+          "price": "29.99",
+          "priceCurrency": "USD",
+          "priceValidUntil": "2027-12-31"
+        },
+        {
+          "@type": "Offer",
+          "name": "Web: Base (monthly)",
+          "url": "https://app.profilehubdossier.com",
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "priceValidUntil": "2027-12-31"
+        },
+        {
+          "@type": "Offer",
+          "name": "Web: Business (monthly)",
+          "url": "https://app.profilehubdossier.com",
+          "price": "9.99",
+          "priceCurrency": "USD",
+          "priceValidUntil": "2027-12-31"
+        }
+      ],
+      "publisher": { "@type": "Organization", "name": "Profile Hub Dossier" }
+    }
+    </script>
+
     <!-- Importing Tailwind CSS via CDN for rapid styling -->
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-slate-50 text-slate-900 font-sans antialiased overflow-x-hidden">
-    
-    <!-- NAVIGATION BAR -->
-    <header class="sticky top-0 bg-white/95 backdrop-blur-sm z-50 border-b border-slate-100">
-        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-            <div class="flex items-center gap-2">
+
+    <!-- APPLE-ONLY START -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="phd-apple" viewBox="0 0 384 512"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 37.3 59 128.8 107.2 127.3 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-84 102.6-121.4-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27-32.1 24.5-61.3 23.7-71.8-23.8 1.4-51.3 16.4-67 34.9-17.3 19.8-27.5 44.3-25.4 71.4 25.9 2 49.4-11.4 68.7-34.5z"/></symbol></svg>
+    <!-- APPLE-ONLY END -->
+
+    <!-- NAVIGATION BAR: brand, Open Web App, App Store -->
+    <header class="md:sticky top-0 bg-white/95 backdrop-blur-sm z-50 border-b border-slate-100">
+        <nav class="max-w-7xl mx-auto px-6 py-4 grid grid-cols-2 md:grid-cols-[1fr_auto_1fr] items-center gap-3">
+            <div class="col-span-2 md:col-span-1 flex items-center justify-center md:justify-start gap-2">
               <img src="images/phd-android.png" alt="Profile Hub Dossier Logo" class="w-8 h-8 object-contain rounded-lg">
-              <span class="font-bold text-xl text-slate-950">Profile Hub Dossier</span>
+              <a href="https://profilehubdossier.com/" class="font-bold text-xl text-slate-950">Profile Hub Dossier</a>
             </div>
-            <a href="#download" class="bg-emerald-600 text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-emerald-700 transition duration-200 shadow-md text-sm">
-                Download Now
-            </a>
+            <div class="md:justify-self-center">
+                <a href="https://app.profilehubdossier.com" class="phd-btn">Open Web App</a>
+            </div>
+            <div class="md:justify-self-end flex justify-end">
+                <!-- APPLE-ONLY START -->
+                <a href="https://apps.apple.com/app/profile-hub-dossier/id6761083776" target="_blank" rel="noopener" class="phd-btn phd-btn-ghost">
+                    <svg aria-hidden="true"><use href="#phd-apple"/></svg>
+                    App Store
+                </a>
+                <!-- APPLE-ONLY END -->
+            </div>
         </nav>
     </header>
 
     <!-- 1. HERO SECTION (CENTERED SAAS SHOWCASE) -->
     <section class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16 text-center overflow-visible">
-        
+
         <!-- Centered Text -->
         <div class="component-fade-in relative z-40">
             <span class="text-sm font-bold tracking-wider text-emerald-600 uppercase mb-4 inline-block">
                 The 100% Local-First <span class="border-b-2 border-emerald-200">[Moneyflow]</span> Tracker & Manager
             </span>
-            
+
             <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 leading-tight max-w-5xl mx-auto mt-4">
                 Effortlessly track and manage finances for <span class="text-emerald-600">You</span> and <span class="text-emerald-600">Everyone You Care About</span>.
             </h1>
-            
+
             <p class="mt-8 text-xl text-slate-600 leading-relaxed max-w-3xl mx-auto">
                 Profile Hub Dossier (PHD) eliminates the friction of budgeting. Instantly log daily spending, assign costs to specific people in your life, and generate beautiful insights to keep your wealth growing—all without ever exposing your private financial data to the cloud.
             </p>
-            
-            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="#download" class="inline-flex items-center justify-center bg-emerald-600 text-white px-10 py-5 rounded-2xl font-bold text-xl hover:bg-emerald-700 transition duration-200 shadow-xl shadow-emerald-500/30">
-                    Download on the App Store
+
+            <div class="mt-10 phd-btn-row justify-center">
+                <a href="https://app.profilehubdossier.com" class="phd-btn phd-btn-xl">Open Web App</a>
+                <!-- APPLE-ONLY START -->
+                <a href="https://apps.apple.com/app/profile-hub-dossier/id6761083776" target="_blank" rel="noopener" class="phd-btn phd-btn-xl phd-btn-ghost">
+                    <svg aria-hidden="true"><use href="#phd-apple"/></svg>
+                    App Store
                 </a>
-                <p class="text-sm text-slate-500 font-medium sm:ml-4 sm:text-left text-center">
-                    No account required.<br>Your data never leaves your phone.
-                </p>
+                <!-- APPLE-ONLY END -->
             </div>
+            <p class="mt-4 text-sm text-slate-500 font-medium">
+                On your iPhone or in your browser. 14-day free trial.<br>Your records stay in a file on your own device.
+            </p>
         </div>
 
         <!-- Interactive Swipe/Drag Coverflow Carousel -->
@@ -84,7 +167,7 @@
     <!-- 2. STICKY SPLIT-SCREEN SHOWCASE (FEATURES) -->
     <section id="features" class="bg-white border-y border-slate-100 relative z-20">
         <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-start gap-16 py-24">
-            
+
             <!-- Left Side: Sticky Text Content -->
             <div class="w-full md:w-1/2 md:sticky md:top-32 space-y-16">
                 <div>
@@ -133,28 +216,28 @@
             <!-- Right Side: Scrolling Images -->
             <div class="w-full md:w-1/2 flex flex-col items-center gap-24 md:py-16">
                 <!-- Feature 1 Image -->
-                <img 
-                    src="images/money-finance-add-money-macy.webp" 
-                    alt="Assigning contacts to expenses" 
+                <img
+                    src="images/money-finance-add-money-macy.webp"
+                    alt="Assigning contacts to expenses"
                     class="max-w-[300px] w-full rounded-[2.5rem] shadow-2xl border-4 border-slate-100"
                     loading="lazy"
                 >
                 <!-- Feature 2 Image -->
-                <img 
-                    src="images/money-finance-add-money-costco.webp" 
-                    alt="Lightning fast category input UI" 
+                <img
+                    src="images/money-finance-add-money-costco.webp"
+                    alt="Lightning fast category input UI"
                     class="max-w-[300px] w-full rounded-[2.5rem] shadow-2xl border-4 border-slate-100"
                     loading="lazy"
                 >
                 <!-- Feature 3 Image -->
-                <img 
-                    src="images/money-finance-summary-report.webp" 
-                    alt="Automated Top 3 spending intelligence report" 
+                <img
+                    src="images/money-finance-summary-report.webp"
+                    alt="Automated Top 3 spending intelligence report"
                     class="max-w-[300px] w-full rounded-[2.5rem] shadow-2xl border-4 border-slate-100"
                     loading="lazy"
                 >
             </div>
-            
+
         </div>
     </section>
 
@@ -167,23 +250,23 @@
                     Generate beautiful insights to keep your budgets on track.
                 </p>
             </div>
-            
+
             <div class="grid md:grid-cols-3 gap-8 items-center justify-items-center">
-                <img 
-                    src="images/money-finance-costco-detail-report.webp" 
-                    alt="Pie chart visualization of expenses" 
+                <img
+                    src="images/money-finance-costco-detail-report.webp"
+                    alt="Pie chart visualization of expenses"
                     class="max-w-[280px] w-full rounded-[2rem] shadow-2xl shadow-emerald-500/20 border-4 border-slate-800"
                     loading="lazy"
                 >
-                <img 
-                    src="images/money-finance-macys-detail-report.webp" 
-                    alt="Detailed transaction list view" 
+                <img
+                    src="images/money-finance-macys-detail-report.webp"
+                    alt="Detailed transaction list view"
                     class="max-w-[280px] w-full rounded-[2rem] shadow-2xl shadow-emerald-500/20 border-4 border-slate-800 transform md:-translate-y-8"
                     loading="lazy"
                 >
-                <img 
-                    src="images/money-finance-summary-report.webp" 
-                    alt="Store breakdown analysis" 
+                <img
+                    src="images/money-finance-summary-report.webp"
+                    alt="Store breakdown analysis"
                     class="max-w-[280px] w-full rounded-[2rem] shadow-2xl shadow-emerald-500/20 border-4 border-slate-800"
                     loading="lazy"
                 >
@@ -207,26 +290,58 @@
         </div>
     </section>
 
-<!-- 4. BOTTOM SECTION (FAQ) -->
+    <!-- 3b. MODULAR APP BANNER -->
+    <section class="py-20 bg-emerald-50 border-b border-emerald-100 text-center px-6">
+        <div class="max-w-3xl mx-auto space-y-5 component-fade-in">
+            <span class="text-sm font-bold tracking-wider text-emerald-600 uppercase">Modular App</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-950">More than moneyflow</h2>
+            <p class="text-lg text-slate-600 leading-relaxed">
+                Moneyflow is just the start. The same app can also manage your Education and Cosmetic records, so you can organize your whole life in one private, local-first place.
+            </p>
+            <div class="pt-3">
+                <a href="https://profilehubdossier.com/" target="_blank" rel="noopener" class="phd-btn phd-btn-lg">See what else PHD can do</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. BOTTOM SECTION (FAQ, always open) -->
     <section id="faq" class="pt-24 pb-12 bg-slate-50">
         <div class="max-w-7xl mx-auto px-6 lg:px-8 component-fade-in">
             <h2 class="text-4xl font-extrabold tracking-tight text-slate-950 text-center mb-16">Frequently Asked Questions</h2>
             <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                
+
                 <!-- Q1 (Privacy - 2 Units Wide) -->
                 <div class="md:col-span-2 bg-white p-8 rounded-2xl shadow-lg border border-slate-100">
                     <dt class="font-bold text-2xl text-emerald-600">Privacy? Privacy! And again, Privacy! Privacy is the main concern—how does Profile Hub Dossier manage it?</dt>
                     <dd class="mt-6 text-lg text-slate-600 leading-relaxed">
-                        <p class="mb-4">Profile Hub Dossier is a local-first app. All client profiles, item details, and business information are saved securely on your local device.</p>
+                        <p class="mb-4">Profile Hub Dossier is a local-first app. Your records stay in a file on your own device.</p>
+
+                        <!-- APPLE-ONLY START -->
+                        <p class="mb-2"><strong>iPhone app:</strong> your main database file is saved on your iPhone and never uploaded anywhere.</p>
                         <ul class="list-disc pl-6 space-y-3 mb-6">
                             <li>Profile Hub Dossier does <strong>NOT</strong> collect your name, location, or phone number.</li>
                             <li>Profile Hub Dossier does <strong>NOT</strong> sell, rent, or trade your data to any third party.</li>
                             <li>Profile Hub Dossier does <strong>NOT</strong> access your camera, microphone, or photo library without your explicit permission requested through your device's operating system.</li>
                             <li>Profile Hub Dossier does <strong>NOT</strong> use our own analytics SDKs to track your behavior. Subscription providers may collect limited interaction data (like paywall views) solely to manage services, which is NOT linked to your identity for advertising.</li>
-                            <li>For any further assistance, please contact: <strong>profilehubdossier@gmail.com</strong></li>
                         </ul>
-                        <br><br>
-                        <a href="https://phd323.github.io/phd-privacy/" class="text-emerald-600 font-bold hover:text-indigo-800 transition">Full privacy policy link &rarr;</a>
+                        <!-- APPLE-ONLY END -->
+
+                        <p class="mb-2"><strong>Web version:</strong> your records file opens in your browser's memory on your own device and is never uploaded to us, because we have no server that holds it.</p>
+                        <ul class="list-disc pl-6 space-y-3 mb-6">
+                            <li>We keep only your <strong>email address</strong>, which we need to send you a sign-in (magic) link, and your <strong>subscription status</strong>. After you tap the magic link, you do not need an account or a password.</li>
+                            <li>Profile Hub Dossier does <strong>NOT</strong> sell, rent, or trade your data, and does <strong>NOT</strong> show ads.</li>
+                            <li>Profile Hub Dossier does <strong>NOT</strong> use third-party advertising trackers, behavioral analytics, or session-recording tools.</li>
+                            <li>Profile Hub Dossier does <strong>NOT</strong> access your camera, microphone, or location.</li>
+                            <li>Card payments are handled by Stripe and never reach PHD.</li>
+                        </ul>
+
+                        <p class="mb-4">For any further assistance, please contact: <strong>support@profilehubdossier.com</strong></p>
+                        <p>
+                            <!-- APPLE-ONLY START -->
+                            <a href="https://phd323.github.io/phd-privacy/" class="text-emerald-600 font-bold hover:text-emerald-800 transition">iPhone app Privacy Policy &rarr;</a><br>
+                            <!-- APPLE-ONLY END -->
+                            <a href="https://profilehubdossier.com/privacy-web.html" class="text-emerald-600 font-bold hover:text-emerald-800 transition">Web version Privacy Policy &rarr;</a>
+                        </p>
                     </dd>
                 </div>
 
@@ -235,7 +350,7 @@
                     <div>
                         <dt class="font-bold text-xl text-emerald-600">Profile Hub Dossier looks good, what is the most important unique feature for phd?</dt>
                         <dd class="mt-4 text-lg text-slate-600 leading-relaxed">
-                            PHD is a modular app, and it isn't only for moneyflow. You can also manage your education profiles with it. Find out more in the Apple App Store.
+                            PHD is a modular app, and it isn't only for moneyflow. You can also manage Education and Cosmetic records with it, all in one place.
                         </dd>
                     </div>
                 </div>
@@ -245,8 +360,12 @@
                     <div>
                         <dt class="font-bold text-xl text-emerald-600">How much does Profile Hub Dossier cost?</dt>
                         <dd class="mt-4 text-lg text-slate-600 leading-relaxed">
-                            $29.99/year after a 14-day free trial. Includes unlimited access to all current profiles (Education, Cosmetic, Moneyflow), plus all future features and updates.
-                      </dd>
+                            <!-- APPLE-ONLY START -->
+                            <p class="mb-3"><strong>iPhone app:</strong> $29.99/year after a 14-day free trial. Includes unlimited access to all current profiles (Education, Cosmetic, Moneyflow), plus all future features and updates.</p>
+                            <!-- APPLE-ONLY END -->
+                            <p class="mb-3"><strong>Web version:</strong> Base is $3.99 USD per month and Business is $9.99 USD per month, both with a 14-day free trial (payment method required). Base includes the Education, Cosmetic and Moneyflow profiles. Business adds appointments, appointment reports, business invoices and Cosmetic Style Transfer. You are not charged during the trial, and you can cancel any time.</p>
+                            <p class="text-base">Separate subscriptions. Prices are subject to change; the price shown at checkout is the price you pay. See the <a href="https://profilehubdossier.com/terms.html" class="text-emerald-600 font-bold hover:text-emerald-800 transition">Web Terms</a>.</p>
+                        </dd>
                     </div>
                 </div>
 
@@ -254,12 +373,18 @@
         </div>
     </section>
 
-    <!-- 5. STANDALONE CTA BUTTON -->
+    <!-- 5. STANDALONE CTA BUTTONS -->
     <section id="download" class="pb-24 pt-4 bg-slate-50 text-center px-6">
         <div class="max-w-3xl mx-auto component-fade-in">
-            <a href="#" class="inline-flex items-center justify-center bg-emerald-600 text-white px-10 py-5 rounded-2xl font-bold text-xl hover:bg-emerald-700 transition duration-200 shadow-2xl shadow-emerald-500/40">
-                Download on the App Store
-            </a>
+            <div class="phd-btn-row justify-center">
+                <a href="https://app.profilehubdossier.com" class="phd-btn phd-btn-xl">Open Web App</a>
+                <!-- APPLE-ONLY START -->
+                <a href="https://apps.apple.com/app/profile-hub-dossier/id6761083776" target="_blank" rel="noopener" class="phd-btn phd-btn-xl phd-btn-ghost">
+                    <svg aria-hidden="true"><use href="#phd-apple"/></svg>
+                    App Store
+                </a>
+                <!-- APPLE-ONLY END -->
+            </div>
         </div>
     </section>
 
@@ -270,7 +395,7 @@
                 Ready to take control of your financial journey?
             </h2>
             <p class="text-emerald-100 text-lg">
-                Profile Hub Dossier is available today. No accounts, no subscriptions, just powerful local-first tracking.
+                Profile Hub Dossier is available today, on your iPhone and in your browser. Start your 14-day free trial.
             </p>
         </div>
     </section>
@@ -279,24 +404,85 @@
     <footer class="bg-slate-950 text-slate-300 py-12 px-6 lg:px-8 border-t border-slate-800">
         <div class="max-w-7xl mx-auto text-center space-y-4">
             <p class="font-semibold text-lg text-white">Profile Hub Dossier</p>
-            <p class="text-sm">The Local-First Financial Tracker &amp; Manager by **fryinocean**</p>
+            <p class="text-sm">The Local-First Financial Tracker &amp; Manager</p>
+            <p class="text-sm"><a href="https://profilehubdossier.com/" class="footer-link">profilehubdossier.com</a></p>
             <p class="text-emerald-400 font-medium pt-2">Your money. Your business. Kept completely private.</p>
-            <p class="text-xs text-slate-500 pt-4">Available exclusively on Apple iOS.</p>
-            
+            <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm pt-2">
+                <!-- APPLE-ONLY START -->
+                <a href="https://phd323.github.io/phd-privacy/" class="footer-link">Apple App Privacy</a>
+                <!-- APPLE-ONLY END -->
+                <a href="https://profilehubdossier.com/privacy-web.html" class="footer-link">Web Privacy</a>
+                <a href="https://profilehubdossier.com/terms.html" class="footer-link">Web Terms</a>
+                <a href="https://profilehubdossier.com/web_phd_manual/" class="footer-link">User Manual</a>
+            </div>
+
             <!-- DISCLAIMER -->
             <div class="mt-10 pt-8 border-t border-slate-800/60 max-w-2xl mx-auto">
                 <p class="text-xs text-slate-500 leading-relaxed">
-                    <strong>Disclaimer:</strong> All information on this page, including pricing and features, is subject to change without notice. As a small team, we assume no liability for outdated content. Please refer to the Apple App Store for the most current details.
+                    <strong>Disclaimer:</strong> All information on this page, including pricing and features, is subject to change without notice. As a small team, we assume no liability for outdated content. Please refer to the Apple App Store (iPhone app) or the web app checkout (web version) for the most current details.
                 </p>
             </div>
         </div>
     </footer>
 
-    <!-- Minimal Animation Styles & Interactive Carousel Script -->
+    <!-- JSON-LD Structured Data (FAQPage, matches the visible Q&A) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "How does Profile Hub Dossier manage privacy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Profile Hub Dossier is a local-first app. Your records stay in a file on your own device. iPhone app: your main database file is saved on your iPhone and never uploaded anywhere. Web version: your records file opens in your browser's memory on your own device and is never uploaded to us. We keep only your email address, which we need to send you a sign-in (magic) link, and your subscription status. After you tap the magic link you do not need an account or a password. Card payments are handled by Stripe. PHD does not sell, rent, or trade your data, does not show ads, and does not access your camera, microphone, or location. Contact: support@profilehubdossier.com"
+        }
+      }, {
+        "@type": "Question",
+        "name": "What is the most important unique feature of Profile Hub Dossier?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PHD is a modular app, and it isn't only for moneyflow. You can also manage Education and Cosmetic records with it, all in one place."
+        }
+      }, {
+        "@type": "Question",
+        "name": "How much does Profile Hub Dossier cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "iPhone app: $29.99/year after a 14-day free trial, including Education, Cosmetic, and Moneyflow profiles plus all future features and updates. Web version: Base is $3.99 USD per month and Business is $9.99 USD per month, both with a 14-day free trial (payment method required). Base includes the Education, Cosmetic and Moneyflow profiles. Business adds appointments, appointment reports, business invoices and Cosmetic Style Transfer. The iPhone app and the web version are separate subscriptions."
+        }
+      }]
+    }
+    </script>
+
+    <!-- Styles & Interactive Carousel Script -->
     <style>
         @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
         .component-fade-in { animation: fadeIn 0.6s ease-out forwards; }
         .delay-100 { animation-delay: 0.1s; }
+
+        .phd-btn-row { display: flex; flex-wrap: wrap; gap: 1rem; }
+        .phd-btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+            box-sizing: border-box; width: 210px; max-width: 100%; min-height: 48px;
+            padding: 0.7rem 1rem; background-color: #059669; border: 2px solid #059669;
+            color: #ffffff; font-weight: 700; font-size: 0.95rem; border-radius: 12px;
+            text-decoration: none; text-align: center;
+            transition: transform 0.2s, background-color 0.2s, color 0.2s;
+        }
+        .phd-btn:hover { background-color: #047857; border-color: #047857; transform: translateY(-2px); }
+        .phd-btn svg { fill: currentColor; width: 18px; height: 18px; }
+        .phd-btn-ghost { background-color: transparent; color: #059669; }
+        .phd-btn-ghost:hover { background-color: #059669; border-color: #059669; color: #ffffff; }
+        .phd-btn-xl { width: 260px; min-height: 60px; font-size: 1.1rem; }
+        .phd-btn-lg { width: auto; min-height: 56px; padding: 0.9rem 2.5rem; font-size: 1.1rem; }
+
+        .footer-link { color: #6ee7b7; text-decoration: none; }
+        .footer-link:hover { color: #ffffff; text-decoration: underline; }
+
+        @media (max-width: 768px) {
+            .phd-btn-row .phd-btn { width: 100%; }
+        }
     </style>
     <script>
         const slides = document.querySelectorAll('.carousel-slide');
@@ -391,4 +577,3 @@
 
 </body>
 </html>
-```[cite: 2]
