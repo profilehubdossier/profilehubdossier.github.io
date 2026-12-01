@@ -283,7 +283,7 @@
     max-width:220px; display:block; margin-left:auto; margin-right:auto;
   }
   .kitcase-pair{ display:flex; gap:16px; justify-content:center; align-items:flex-start; }
-  .kitcase-pair img{ max-width:200px; margin-left:0; margin-right:0; }
+  .kitcase-pair img{ max-width:200px; margin-left:0; margin-right:0; aspect-ratio:662 / 905; object-fit:fill; }
   .pic-note{
     font-family:var(--font-label); font-size:.68rem; letter-spacing:.06em; text-transform:uppercase;
     color:var(--ivory-soft); text-align:center; margin:10px 0 0;
@@ -422,47 +422,6 @@
     </div>
   </section>
 
-  <!-- ===================== PROOF 01 ===================== -->
-  <section class="block-proof">
-    <div class="wrap">
-      <div class="proof-inner">
-        <div class="proof-copy">
-          <span class="idx">01 — CLIENT PROFILES</span>
-          <h2>Custom profiles for a client's diverse needs.</h2>
-          <ul class="proof-list">
-            <li>Create unlimited, case-specific client profiles with custom style names—like a "2027 July Summer Vibe" or "2027 September Bridal Prep"—to easily meet your clients' varying demands.</li>
-            <li>Digitize your makeup item inventory. Log specific details like item name, cost, and quantity directly to a client's profile. This guarantees your business thrives through effective kit management and seamless makeup expense tracking.</li>
-            <li>Intelligently organize and categorize profile details by season, event, price, quantity, or new style, ensuring a clear view of the whole picture to stay ahead of the latest trends without the mess.</li>
-          </ul>
-        </div>
-        <div class="kitcase" data-tab="Add Cosmetic">
-          <img src="images/phd-mua-add-profile.webp" alt="PHD Add Cosmetic screen showing a client contact, a named style profile, item, cost and quantity fields" loading="lazy">
-          <p class="pic-note">Same screen on iPhone and web</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== PROOF 02 ===================== -->
-  <section class="block-proof">
-    <div class="wrap">
-      <div class="proof-inner is-reversed">
-        <div class="proof-copy">
-          <span class="idx">02 — BUSINESS REPORT</span>
-          <h2>Visual makeup expense reports, filtered by client and date.</h2>
-          <ul class="proof-list">
-            <li>Custom date ranges. Ensure you only see the most important, updated info, saving the most valuable asset in all aspects: TIME.</li>
-            <li>Detailed expense reports. Check an itemized tracking table alongside a visual pie chart for a clear overview, instantly highlighting the most important kit inventory and expense data for your beauty business.</li>
-            <li>Secure profile sharing. Import and export detailed cosmetic profiles—automatically hiding the client's private name—to safely exchange kit data with business partners and unlock new industry opportunities. On the web, Cosmetic Style Transfer is part of the Business plan.</li>
-          </ul>
-        </div>
-        <div class="kitcase" data-tab="Cosmetic Report">
-          <img src="images/phd-mua-summary.webp" alt="PHD Cosmetic Summary screen showing a dated cost breakdown and pie chart for a client's products" loading="lazy"> <!-- block 02: the Cosmetic Summary pic (Apple pic, web looks the same) -->
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ===================== CHOOSE YOUR VERSION ===================== -->
   <section class="block-versions" id="versions">
     <div class="wrap">
@@ -513,12 +472,13 @@
     </div>
   </section>
 
+
   <!-- ===================== PROOF 03 (web Business) ===================== -->
   <section class="block-proof">
     <div class="wrap">
       <div class="proof-inner">
         <div class="proof-copy">
-          <span class="idx">03 — WEB BUSINESS PLAN</span>
+          <span class="idx">01 — WEB BUSINESS PLAN</span>
           <h2>Appointments, appointment reports and invoices.</h2>
           <p style="margin:0 0 1em;"><span class="tag">Web Business plan</span></p>
           <ul class="proof-list">
@@ -535,6 +495,54 @@
           <div>
             <img src="images/phd-mua-invoice.webp" alt="PHD web invoice preview with artist, client, appointment details and payment summary" loading="lazy">
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== PROOF 01 ===================== -->
+  <section class="block-proof">
+    <div class="wrap">
+      <div class="proof-inner">
+        <div class="proof-copy">
+          <span class="idx">02 — CLIENT PROFILES</span>
+          <h2>Custom profiles for a client's diverse needs.</h2>
+          <!-- APPLE-ONLY START -->
+          <p style="margin:0 0 1em;"><span class="tag">Same features on iPhone and web</span></p>
+          <!-- APPLE-ONLY END -->
+          <ul class="proof-list">
+            <li>Create unlimited, case-specific client profiles with custom style names—like a "2027 July Summer Vibe" or "2027 September Bridal Prep"—to easily meet your clients' varying demands.</li>
+            <li>Digitize your makeup item inventory. Log specific details like item name, cost, and quantity directly to a client's profile. This guarantees your business thrives through effective kit management and seamless makeup expense tracking.</li>
+            <li>Intelligently organize and categorize profile details by season, event, price, quantity, or new style, ensuring a clear view of the whole picture to stay ahead of the latest trends without the mess.</li>
+          </ul>
+        </div>
+        <div class="kitcase" data-tab="Add Cosmetic">
+          <img src="images/phd-mua-add-profile.webp" alt="PHD Add Cosmetic screen showing a client contact, a named style profile, item, cost and quantity fields" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== PROOF 02 ===================== -->
+  <section class="block-proof">
+    <div class="wrap">
+      <div class="proof-inner is-reversed">
+        <div class="proof-copy">
+          <span class="idx">03 — SUMMARY REPORT</span>
+          <h2>Visual makeup expense summary reports, filtered by client and date.</h2>
+          <!-- APPLE-ONLY START -->
+          <p style="margin:0 0 1em;"><span class="tag">Same features on iPhone and web</span></p>
+          <!-- APPLE-ONLY END -->
+          <ul class="proof-list">
+            <li>Custom date ranges. Ensure you only see the most important, updated info, saving the most valuable asset in all aspects: TIME.</li>
+            <li>Detailed expense reports. Check an itemized tracking table alongside a visual pie chart for a clear overview, instantly highlighting the most important kit inventory and expense data for your beauty business.</li>
+            <li>Secure profile sharing. Import and export detailed cosmetic profiles—automatically hiding the client's private name—to safely exchange kit data with business partners and unlock new industry opportunities. On the web, Cosmetic Style Transfer is part of the Business plan.</li>
+          </ul>
+        </div>
+        <div class="kitcase" data-tab="Cosmetic Summary">
+          <img src="images/phd-mua-summary.webp" alt="PHD Cosmetic Summary screen showing a dated cost breakdown and pie chart for a client's products" loading="lazy">
         </div>
       </div>
     </div>
