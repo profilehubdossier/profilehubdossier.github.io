@@ -366,6 +366,7 @@
     font-family:var(--font-label); font-size:1.3rem; color:var(--burgundy);
   }
   details.faq-item[open] summary::after{ content:"\2212"; }
+   details.faq-item summary{ pointer-events:none; cursor:default; } 
   .faq-a{ padding:0 0 12px; color:var(--ink-soft); max-width:70ch; }
   .faq-a p{ margin:0 0 .9em; }
   .faq-a a{ color:var(--burgundy); }
@@ -676,6 +677,6 @@
     <p style="flex-basis: 100%; margin: 16px 0 0; font-size: 0.85em; opacity: 0.8;"><strong>Disclaimer:</strong> All information on this page, including pricing and features, is subject to change without notice. As a small team, we assume no liability for outdated content. Please refer to the Apple App Store (iPhone app) or the web app checkout (web version) for the most current details.</p>
   </div>
 </footer>
-
+  <script>document.querySelectorAll('details.faq-item').forEach(function(d){ d.open = true; });</script>
 </body>
 </html>
