@@ -337,11 +337,6 @@
     justify-content: center;
   }
 
-  .phd-box-pin-r3 {
-    grid-column: 3 / 4;
-    grid-row: 3 / 4;
-  }
-
   .phd-box-sm {
     grid-column: span 1;
     grid-row: span 1;
@@ -613,7 +608,6 @@
       grid-row: auto;
       min-height: 380px;
     }
-    .phd-box-pin-r3 { grid-column: auto; grid-row: auto; }
   }
 
   @media (max-width: 768px) {
@@ -848,42 +842,28 @@
           <div class="phd-img-placeholder"><img src="images/beauty-add-cosmetic-profile.webp" alt="PHD Add Cosmetic screen showing a custom style profile with item, cost, and quantity fields" loading="lazy"></div>
         </div>
 
-        <!-- Small Box (WEB BUSINESS): Appointments & Invoices (Links to the user manual, Cosmetic row) -->
+        <!-- Small Box: Local-First Privacy (Top right, row 1) -->
         <div class="phd-bento-box phd-box-sm">
           <div class="phd-box-header">
             <div class="phd-icon-container">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             </div>
-            <h3 class="phd-bento-title">Appointments & Invoices</h3>
+            <h3 class="phd-bento-title">Local-First Privacy</h3>
           </div>
-          <span class="phd-tag">Web Business extra</span>
-          <p class="phd-bento-text">Book clients, track deposit and balance due, and make PDF invoices.</p>
-          <a href="https://profilehubdossier.com/web_phd_manual/#cosmetic" target="_blank" rel="noopener" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
+          <p class="phd-bento-text">Your beauty records stay in a file on your own device.</p>
+          <a href="#faq-privacy" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
         </div>
 
-        <!-- Small Box (WEB BUSINESS): Appointment Report (Links to the user manual, Cosmetic row) -->
+        <!-- Small Box: Custom Profiles (Top right, row 2) -->
         <div class="phd-bento-box phd-box-sm">
           <div class="phd-box-header">
             <div class="phd-icon-container">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
             </div>
-            <h3 class="phd-bento-title">Appointment Report</h3>
+            <h3 class="phd-bento-title">Custom Profiles</h3>
           </div>
-          <span class="phd-tag">Web Business extra</span>
-          <p class="phd-bento-text">See appointments, hours, status and balances for any date range. Filter and sort.</p>
-          <a href="https://profilehubdossier.com/web_phd_manual/#cosmetic" target="_blank" rel="noopener" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
-        </div>
-
-        <!-- Small Box: Summary and Report (Pinned to right column, row 3) -->
-        <div class="phd-bento-box phd-box-sm phd-box-pin-r3">
-          <div class="phd-box-header">
-            <div class="phd-icon-container">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            </div>
-            <h3 class="phd-bento-title">Summary & Report</h3>
-          </div>
-          <p class="phd-bento-text">Pick a date range for summaries, itemized sheets and pie charts of your spending.</p>
-          <a href="https://profilehubdossier.com/web_phd_manual/#cosmetic" target="_blank" rel="noopener" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
+          <p class="phd-bento-text">Tailor profiles for any topic or style.</p>
+          <a href="#faq-challenge" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
         </div>
 
         <!-- Small Box: Modular App (Links to FAQ unique) -->
@@ -898,28 +878,30 @@
           <a href="#faq-unique" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
         </div>
 
-        <!-- Small Box: Local-First Privacy (Links to FAQ privacy) -->
+        <!-- Small Box (WEB BUSINESS): Appointments & Invoices (On top of Summary & Report) -->
         <div class="phd-bento-box phd-box-sm">
           <div class="phd-box-header">
             <div class="phd-icon-container">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             </div>
-            <h3 class="phd-bento-title">Local-First Privacy</h3>
+            <h3 class="phd-bento-title">Appointments & Invoices</h3>
           </div>
-          <p class="phd-bento-text">Your beauty records stay in a file on your own device.</p>
-          <a href="#faq-privacy" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
+          <span class="phd-tag">Web Business extra</span>
+          <p class="phd-bento-text">Book clients, track deposit and balance due, and make PDF invoices.</p>
+          <a href="https://profilehubdossier.com/web_phd_manual/#cosmetic" target="_blank" rel="noopener" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
         </div>
 
-        <!-- Small Box: Custom Profiles (Links to FAQ challenge) -->
+        <!-- Small Box (WEB BUSINESS): Appointment Report (On top of Summary & Report) -->
         <div class="phd-bento-box phd-box-sm">
           <div class="phd-box-header">
             <div class="phd-icon-container">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
             </div>
-            <h3 class="phd-bento-title">Custom Profiles</h3>
+            <h3 class="phd-bento-title">Appointment Report</h3>
           </div>
-          <p class="phd-bento-text">Tailor profiles for any topic or style.</p>
-          <a href="#faq-challenge" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
+          <span class="phd-tag">Web Business extra</span>
+          <p class="phd-bento-text">See appointments, hours, status and balances for any date range. Filter and sort.</p>
+          <a href="https://profilehubdossier.com/web_phd_manual/#cosmetic" target="_blank" rel="noopener" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
         </div>
 
         <!-- Small Box: Declutter & Stop Dupes (merged: Stop Buying Dupes + Items Inventory + Reduce the Mess) -->
@@ -932,6 +914,18 @@
           </div>
           <p class="phd-bento-text">Keep a record of every item, never buy the same shade twice, and know what you own and what expires.</p>
           <a href="#faq-dupes" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
+        </div>
+
+        <!-- Small Box: Summary and Report (Links to the user manual, Cosmetic row) -->
+        <div class="phd-bento-box phd-box-sm">
+          <div class="phd-box-header">
+            <div class="phd-icon-container">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <h3 class="phd-bento-title">Summary & Report</h3>
+          </div>
+          <p class="phd-bento-text">Pick a date range for summaries, itemized sheets and pie charts of your spending.</p>
+          <a href="https://profilehubdossier.com/web_phd_manual/#cosmetic" target="_blank" rel="noopener" class="phd-action-link">Learn more <span class="phd-arrow">→</span></a>
         </div>
 
         <!-- Small Box: Share with Besties (Links to FAQ reviews) -->
