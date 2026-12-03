@@ -46,7 +46,7 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
+  "@type": "Page",
   "mainEntity": [
     {
       "@type": "Question",
@@ -347,30 +347,30 @@
   }
 
   /* ============================================================
-     BLOCK: FAQ (tap to open, same idea as the manual page)
+     BLOCK:  (tap to open, same idea as the manual page)
   ============================================================= */
-  .block-faq{ padding:72px 0; }
-  .faq-head{ max-width:56ch; margin-bottom:32px; }
-  .faq-list{ max-width:78ch; }
-  details.faq-item{
+  .block-{ padding:72px 0; }
+  .-head{ max-width:56ch; margin-bottom:32px; }
+  .-list{ max-width:78ch; }
+  details.-item{
     background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
     padding:0 18px; margin-bottom:12px;
   }
-  details.faq-item summary{
+  details.-item summary{
     list-style:none; cursor:pointer; padding:16px 28px 16px 0; position:relative;
     font-family:var(--font-body); font-weight:600; font-size:1.02rem; color:var(--ink);
   }
-  details.faq-item summary::-webkit-details-marker{ display:none; }
-  details.faq-item summary::after{
+  details.-item summary::-webkit-details-marker{ display:none; }
+  details.-item summary::after{
     content:"+"; position:absolute; right:2px; top:50%; transform:translateY(-50%);
     font-family:var(--font-label); font-size:1.3rem; color:var(--burgundy);
   }
-  details.faq-item[open] summary::after{ content:"\2212"; }
-   details.faq-item summary{ pointer-events:none; cursor:default; } 
-  .faq-a{ padding:0 0 12px; color:var(--ink-soft); max-width:70ch; }
-  .faq-a p{ margin:0 0 .9em; }
-  .faq-a a{ color:var(--burgundy); }
-  .faq-a .lbl{ color:var(--ink); font-weight:600; }
+  details.-item[open] summary::after{ content:"\2212"; }
+   details.-item summary{ pointer-events:none; cursor:default; } 
+  .-a{ padding:0 0 12px; color:var(--ink-soft); max-width:70ch; }
+  .-a p{ margin:0 0 .9em; }
+  .-a a{ color:var(--burgundy); }
+  .-a .lbl{ color:var(--ink); font-weight:600; }
 
   /* ============================================================
      BLOCK: CTA BAND
@@ -403,7 +403,7 @@
     .features-grid{ grid-template-columns:1fr 1fr; }
     .block-hero{ padding:56px 0 44px; }
     .block-features .wrap{ padding-top:44px; }
-    .block-faq{ padding:56px 0; }
+    .block-{ padding:56px 0; }
     .block-cta{ padding:48px 0; }
   }
 
@@ -552,7 +552,6 @@
       <p class="versions-note">The iPhone app and the web version are separate products with separate subscriptions. Prices are in US dollars.</p>
     </div>
   </section>
-
      
   <!-- ===================== FAQ (tap to open) ===================== -->
   <section class="block-faq" id="faq">
