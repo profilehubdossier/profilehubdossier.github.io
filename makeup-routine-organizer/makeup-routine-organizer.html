@@ -401,6 +401,19 @@
     margin-bottom: 1rem;
   }
 
+  /* Tutorial videos (tap to play, nothing downloads until tap) */
+  :root{ --burgundy:#581c87; }
+  .phd-tutorials-section{ padding:1rem 0 3rem 0; }
+  .phd-tutorials-label{ font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#6b21a8; text-align:center; margin:0 0 0.5rem 0; }
+  .phd-tutorials-heading{ font-size:1.75rem; font-weight:800; color:#3b0764; text-align:center; margin:0 0 0.5rem 0; }
+  .phd-tutorials-note{ text-align:center; color:#475569; font-size:0.9rem; margin:0 auto 1.5rem auto; max-width:700px; }
+  .phd-tutorials-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.5rem; max-width:900px; margin:0 auto; }
+  .phd-tutorial-card{ background:#ffffff; border:1px solid #f1f5f9; border-radius:28px; padding:1.5rem; box-shadow:0 4px 20px rgba(0,0,0,0.03); display:flex; flex-direction:column; }
+  .phd-tutorial-title{ font-size:1.25rem; font-weight:800; color:#0f172a; margin:0.25rem 0 0.5rem 0; }
+  .phd-tutorial-text{ color:#475569; font-size:0.95rem; margin:0 0 1rem 0; }
+  .phd-tutorial-card video{ width:100%; aspect-ratio:16 / 9; display:block; margin-top:auto; background:#0f172a; border-radius:16px; }
+  .phd-tutorial-card video a{ color:#ffffff; }
+
        /* 5. Choose your version */
   .phd-versions-section {
 padding: 1rem 0 0 0; 
@@ -734,6 +747,15 @@ padding: 1rem 0 0 0;
     .phd-footer {
       background-color: #0f172a;
     }
+    .phd-tutorial-card {
+      background: #1e293b;
+      border-color: #334155;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+    .phd-tutorials-heading { color: #f8fafc; }
+    .phd-tutorials-label { color: #d8b4fe; }
+    .phd-tutorial-title { color: #f1f5f9; }
+    .phd-tutorial-text, .phd-tutorials-note { color: #94a3b8; }
   }
 </style>
 </head>
@@ -895,7 +917,37 @@ padding: 1rem 0 0 0;
 
     </section>
 
-           <!-- Choose your version -->
+    <!-- Tutorial videos -->
+    <section class="phd-tutorials-section" id="tutorials">
+      <div class="phd-tutorials-label">Tutorial videos</div>
+      <h2 class="phd-tutorials-heading">See the web app in action.</h2>
+      <p class="phd-tutorials-note">Demo recorded in the web app. We skip the payment step to keep this demo safe.</p>
+      <div class="phd-tutorials-grid">
+
+        <div class="phd-tutorial-card">
+          <div class="phd-version-label">Video 1 / Web Business</div>
+          <h3 class="phd-tutorial-title">Full tutorial</h3>
+          <p class="phd-tutorial-text">A quick tour of the web app from start to finish. Recorded on the Business plan, it shows about 90% of the features and functions.</p>
+          <video controls preload="none" playsinline>
+            <source src="https://profilehubdossier.com/videos/full-tutorial.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="https://profilehubdossier.com/videos/full-tutorial.mp4">Open the video</a>
+          </video>
+        </div>
+
+        <div class="phd-tutorial-card">
+          <div class="phd-version-label">Video 2 / Web Business</div>
+          <h3 class="phd-tutorial-title">Export / Import / Transfer Cosmetic style</h3>
+          <p class="phd-tutorial-text">Business plan only. See how Cosmetic Style file and records transfer between users, team members and friends.</p>
+          <video controls preload="none" playsinline>
+            <source src="https://profilehubdossier.com/videos/ex-import-transfer.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="https://profilehubdossier.com/videos/ex-import-transfer.mp4">Open the video</a>
+          </video>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Choose your version -->
     <section class="phd-versions-section" id="versions">
       <h2 class="phd-versions-heading">On your iPhone or in your browser</h2>
       <div class="phd-versions-grid">
@@ -1147,5 +1199,6 @@ padding: 1rem 0 0 0;
   });
 </script>
 <!-- END PROFILE HUB DOSSIER PROMO PAGE -->
+<script src="/jump-menu.js" defer></script>
 </body>
 </html>
