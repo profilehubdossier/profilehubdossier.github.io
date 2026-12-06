@@ -22,7 +22,18 @@ window.MANUAL_TEXT = {
     docTitle: "User manual | Profile Hub Dossier",
     brand: "Profile Hub Dossier",
     title: "User manual",
-    lede: "Everything you need to use PHD on the web, step by step."
+        lede: "Everything you need to use PHD on the web, step by step."
+  },
+
+  // Tutorial video, shown first, above the General section
+  tutorial: {
+    title: "Watch the full tutorial",
+    note: "Demo recorded in the web app. We skip the payment step to keep this demo safe.",
+    videoTitle: "Full tutorial",
+    text: "A quick tour of the web app from start to finish. Recorded on the Business plan, it shows about 90% of the features and functions.",
+    src: "https://profilehubdossier.com/videos/full-tutorial.mp4",
+    fallback: "Your browser can't play this video.",
+    open: "Open the video"
   },
 
   // The 3 buttons that stay at the top. target = the id of the section it scrolls to.
