@@ -40,13 +40,13 @@
   },
   "mainEntityOfPage": "https://profilehubdossier.com/beauty-collection-declutter-tracker/makeup-inventory-organizer.html",
   "datePublished": "2026-07-11",
-  "dateModified": "2026-11-30"
+  "dateModified": "2026-12-06"
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Page",
+  "@type": "FAQPage",
   "mainEntity": [
     {
       "@type": "Question",
@@ -302,6 +302,27 @@
   }
 
   /* ============================================================
+     BLOCK: TUTORIAL VIDEOS (tap to play, nothing downloads until tap)
+  ============================================================= */
+  .block-tutorials{ padding:8px 0 72px; }
+  .tutorials-head{ max-width:56ch; margin-bottom:32px; }
+  .tutorials-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:24px; }
+  .tutorial-card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:24px 22px 26px; display:flex; flex-direction:column;
+  }
+  .tutorial-card .tc-code{
+    font-family:var(--font-label); font-size:.72rem; color:var(--sage); letter-spacing:.08em;
+  }
+  .tutorial-card h3{ font-size:1.25rem; margin:.4em 0 .4em; }
+  .tutorial-card p{ color:var(--ink-soft); font-size:.95rem; margin:0 0 16px; }
+  .tutorial-card video{
+    width:100%; aspect-ratio:16 / 9; display:block; margin-top:auto;
+    background:var(--ink); border-radius:8px;
+  }
+  .tutorial-card video a{ color:#fff; }
+
+  /* ============================================================
      BLOCK: VERSIONS (iPhone and web cards)
   ============================================================= */
   .block-versions{ padding:8px 0 72px; }
@@ -347,30 +368,30 @@
   }
 
   /* ============================================================
-     BLOCK:  (tap to open, same idea as the manual page)
+     BLOCK: FAQ (tap to open, same idea as the manual page)
   ============================================================= */
-  .block-{ padding:72px 0; }
-  .-head{ max-width:56ch; margin-bottom:32px; }
-  .-list{ max-width:78ch; }
-  details.-item{
+  .block-faq{ padding:72px 0; }
+  .faq-head{ max-width:56ch; margin-bottom:32px; }
+  .faq-list{ max-width:78ch; }
+  details.faq-item{
     background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
     padding:0 18px; margin-bottom:12px;
   }
-  details.-item summary{
+  details.faq-item summary{
     list-style:none; cursor:pointer; padding:16px 28px 16px 0; position:relative;
     font-family:var(--font-body); font-weight:600; font-size:1.02rem; color:var(--ink);
   }
-  details.-item summary::-webkit-details-marker{ display:none; }
-  details.-item summary::after{
+  details.faq-item summary::-webkit-details-marker{ display:none; }
+  details.faq-item summary::after{
     content:"+"; position:absolute; right:2px; top:50%; transform:translateY(-50%);
     font-family:var(--font-label); font-size:1.3rem; color:var(--burgundy);
   }
-  details.-item[open] summary::after{ content:"\2212"; }
-   details.-item summary{ pointer-events:none; cursor:default; } 
-  .-a{ padding:0 0 12px; color:var(--ink-soft); max-width:70ch; }
-  .-a p{ margin:0 0 .9em; }
-  .-a a{ color:var(--burgundy); }
-  .-a .lbl{ color:var(--ink); font-weight:600; }
+  details.faq-item[open] summary::after{ content:"\2212"; }
+   details.faq-item summary{ pointer-events:none; cursor:default; } 
+  .faq-a{ padding:0 0 12px; color:var(--ink-soft); max-width:70ch; }
+  .faq-a p{ margin:0 0 .9em; }
+  .faq-a a{ color:var(--burgundy); }
+  .faq-a .lbl{ color:var(--ink); font-weight:600; }
 
   /* ============================================================
      BLOCK: CTA BAND
@@ -403,7 +424,7 @@
     .features-grid{ grid-template-columns:1fr 1fr; }
     .block-hero{ padding:56px 0 44px; }
     .block-features .wrap{ padding-top:44px; }
-    .block-{ padding:56px 0; }
+    .block-faq{ padding:56px 0; }
     .block-cta{ padding:48px 0; }
   }
 
@@ -414,6 +435,7 @@
     .site-header .header-cta:last-child{ justify-self:stretch; }
     .hero-copy h1{ white-space:normal !important; font-size:clamp(1.6rem, 7vw, 2.1rem) !important; }
     .features-grid{ grid-template-columns:1fr; }
+    .tutorials-grid{ grid-template-columns:1fr; }
     .btn{ width:100%; }
     .hero-actions, .cta-actions{ flex-direction:column; align-items:stretch; }
   }
@@ -503,6 +525,39 @@
           <h3>Works in your browser</h3>
           <p>Use PHD on almost any smartphone, tablet or computer. Open your file, add and review your records, then download the updated file to your device.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TUTORIAL VIDEOS ===================== -->
+  <section class="block-tutorials" id="tutorials">
+    <div class="wrap">
+      <div class="tutorials-head">
+        <p class="eyebrow">Tutorial videos</p>
+        <h2>See the web app in action.</h2>
+      </div>
+      <div class="tutorials-grid">
+
+        <div class="tutorial-card">
+          <div class="tc-code">VIDEO—01 / WEB APP</div>
+          <h3>Full tutorial video</h3>
+          <p>A quick tour of the web app from start to finish.</p>
+          <video controls preload="none" playsinline>
+            <source src="https://profilehubdossier.com/videos/full-tutorial.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="https://profilehubdossier.com/videos/full-tutorial.mp4">Open the video</a>
+          </video>
+        </div>
+
+        <div class="tutorial-card">
+          <div class="tc-code">VIDEO—02 / WEB BUSINESS</div>
+          <h3>Export / Import transfer video</h3>
+          <p>See how Cosmetic Style Transfer moves your styles between files (Business plan).</p>
+          <video controls preload="none" playsinline>
+            <source src="https://profilehubdossier.com/videos/ex-import-transfer.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="https://profilehubdossier.com/videos/ex-import-transfer.mp4">Open the video</a>
+          </video>
+        </div>
+
       </div>
     </div>
   </section>
@@ -679,5 +734,6 @@
   </div>
 </footer>
   <script>document.querySelectorAll('details.faq-item').forEach(function(d){ d.open = true; });</script>
+  <script src="/jump-menu.js" defer></script>
 </body>
 </html>
