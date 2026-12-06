@@ -6,6 +6,7 @@
   window.__phdJump = true;
 
   var APP_URL = 'https://app.profilehubdossier.com';
+  var thisScript = document.currentScript;
 
   var css =
     '.phd-jump{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:90;' +
@@ -39,7 +40,7 @@
   root.className = 'phd-jump';
   root.innerHTML =
     '<ul class="phd-jump-menu" id="phd-jump-menu" role="menu">' +
-    '<li role="none"><button type="button" role="menuitem" data-go="top">Top</button></li>' +
+    '<li role="none" data-item="top"><button type="button" role="menuitem" data-go="top">Top</button></li>' +
     '<li role="none" data-item="tutorials"><button type="button" role="menuitem" data-go="tutorials">Tutorial videos</button></li>' +
     '<li role="none"><a role="menuitem" class="phd-app" href="' + APP_URL + '" target="_blank" rel="noopener">Open app</a></li>' +
     '</ul>' +
@@ -51,6 +52,9 @@
   var btn = root.querySelector('.phd-jump-btn');
   var tutItem = root.querySelector('[data-item="tutorials"]');
   if (!document.getElementById('tutorials')) tutItem.style.display = 'none';
+  if (thisScript && thisScript.hasAttribute('data-no-top')) {
+    root.querySelector('[data-item="top"]').style.display = 'none';
+  }
 
   function reduced() {
     return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
