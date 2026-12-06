@@ -389,6 +389,40 @@
   }
 
   // ── Sections ────────────────────────────────────────────────
+    // Tutorial video: first block on the page (text comes from en.js, skipped if there is none)
+  if (T.tutorial) {
+    var tut = T.tutorial;
+    var tcard = el("section", "card");
+    tcard.id = "tutorials";
+
+    var thead = el("div", "sec-head");
+    var ttile = el("span", "tile");
+    ttile.appendChild(icon("play_circle"));
+    thead.appendChild(ttile);
+    thead.appendChild(el("h2", null, tut.title));
+    tcard.appendChild(thead);
+    tcard.appendChild(el("p", "intro", tut.note));
+
+    var tbox = el("div", "tut-box");
+    tbox.appendChild(el("p", "tut-title", tut.videoTitle));
+    tbox.appendChild(el("p", "tut-text", tut.text));
+    var tv = document.createElement("video");
+    tv.controls = true;
+    tv.preload = "none";
+    tv.setAttribute("playsinline", "");
+    var tsrc = document.createElement("source");
+    tsrc.src = tut.src;
+    tsrc.type = "video/mp4";
+    tv.appendChild(tsrc);
+    tv.appendChild(document.createTextNode(tut.fallback + " "));
+    var tlink = el("a", null, tut.open);
+    tlink.href = tut.src;
+    tv.appendChild(tlink);
+    tbox.appendChild(tv);
+    tcard.appendChild(tbox);
+    app.appendChild(tcard);
+  }
+
   T.sections.forEach(function (sec) {
     inlineMap = sec.inline || {};
 
