@@ -403,23 +403,25 @@
     tcard.appendChild(thead);
     tcard.appendChild(el("p", "intro", tut.note));
 
-    var tbox = el("div", "tut-box");
-    tbox.appendChild(el("p", "tut-title", tut.videoTitle));
-    tbox.appendChild(el("p", "tut-text", tut.text));
-    var tv = document.createElement("video");
-    tv.controls = true;
-    tv.preload = "none";
-    tv.setAttribute("playsinline", "");
-    var tsrc = document.createElement("source");
-    tsrc.src = tut.src;
-    tsrc.type = "video/mp4";
-    tv.appendChild(tsrc);
-    tv.appendChild(document.createTextNode(tut.fallback + " "));
-    var tlink = el("a", null, tut.open);
-    tlink.href = tut.src;
-    tv.appendChild(tlink);
-    tbox.appendChild(tv);
-    tcard.appendChild(tbox);
+        (tut.videos || []).forEach(function (vd) {
+      var tbox = el("div", "tut-box");
+      tbox.appendChild(el("p", "tut-title", vd.title));
+      tbox.appendChild(el("p", "tut-text", vd.text));
+      var tv = document.createElement("video");
+      tv.controls = true;
+      tv.preload = "none";
+      tv.setAttribute("playsinline", "");
+      var tsrc = document.createElement("source");
+      tsrc.src = vd.src;
+      tsrc.type = "video/mp4";
+      tv.appendChild(tsrc);
+      tv.appendChild(document.createTextNode(tut.fallback + " "));
+      var tlink = el("a", null, tut.open);
+      tlink.href = vd.src;
+      tv.appendChild(tlink);
+      tbox.appendChild(tv);
+      tcard.appendChild(tbox);
+    });
     app.appendChild(tcard);
   }
 
