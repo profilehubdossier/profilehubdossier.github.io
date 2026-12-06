@@ -26,14 +26,23 @@ window.MANUAL_TEXT = {
   },
 
   // Tutorial video, shown first, above the General section
-  tutorial: {
-    title: "Watch the full tutorial",
+   tutorial: {
+    title: "Watch the tutorial videos",
     note: "Demo recorded in the web app. We skip the payment step to keep this demo safe.",
-    videoTitle: "Full tutorial",
-    text: "A quick tour of the web app from start to finish. Recorded on the Business plan, it shows about 90% of the features and functions.",
-    src: "https://profilehubdossier.com/videos/full-tutorial.mp4",
     fallback: "Your browser can't play this video.",
-    open: "Open the video"
+    open: "Open the video",
+    videos: [
+      {
+        title: "Full tutorial",
+        text: "A quick tour of the web app from start to finish. Recorded on the Business plan, it shows about 90% of the features and functions.",
+        src: "https://profilehubdossier.com/videos/full-tutorial.mp4"
+      },
+      {
+        title: "Export / Import / Transfer Cosmetic style",
+        text: "Business plan only. See how Cosmetic Style file and records transfer between users, team members and friends.",
+        src: "https://profilehubdossier.com/videos/ex-import-transfer.mp4"
+      }
+    ]
   },
 
   // The 3 buttons that stay at the top. target = the id of the section it scrolls to.
