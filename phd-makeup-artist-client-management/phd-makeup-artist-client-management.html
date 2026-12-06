@@ -34,9 +34,7 @@
     "name": "Fryinocean",
     "logo": { "@type": "ImageObject", "url": "https://profilehubdossier.com/assets/logo.png" }
   },
-  "mainEntityOfPage": "https://profilehubdossier.com/phd-makeup-artist-client-management/phd-makeup-artist-client-management.html",
-  "datePublished": "2026-08-03",
-  "dateModified": "2026-11-30"
+  "mainEntityOfPage": "https://profilehubdossier.com/phd-makeup-artist-client-management/phd-makeup-artist-client-management.html"
 }
 </script>
 <script type="application/ld+json">
@@ -102,7 +100,7 @@
       "name": "How does Profile Hub Dossier actually help my makeup business, not just my kit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Every makeup item logged against a client carries a specific cost, which rolls into a detailed business report with a visual expense breakdown. This tracks the exact record most professional artists never keep: what a client actually costs you, tracked accurately instead of guessed. On the web Business plan you can also log appointments, review appointment reports, and create PDF invoices."
+        "text": "Every makeup item logged against a client carries a specific cost, which rolls into a detailed business report with a visual expense breakdown. This tracks the exact record most professional artists never keep—what a client actually costs you, tracked accurately instead of guessed. On the web Business plan you can also log appointments, review appointment reports, and create PDF invoices."
       }
     },
     {
@@ -156,6 +154,13 @@
     --teal:       #4E8C82;
     --rule:       #35333A;
     --tag-ink:    #0F0F10;
+
+    /* colors used by the shared jump-menu.js button */
+    --burgundy:   #E2A93A;
+    --card:       #201F23;
+    --line:       #35333A;
+    --ink:        #EDE8DC;
+    --paper-deep: #35333A;
 
     --font-display: 'Space Grotesk', 'Arial Narrow', sans-serif;
     --font-body:    'Inter', -apple-system, sans-serif;
@@ -288,6 +293,24 @@
     font-family:var(--font-label); font-size:.68rem; letter-spacing:.06em; text-transform:uppercase;
     color:var(--ivory-soft); text-align:center; margin:10px 0 0;
   }
+
+  /* ---------- TUTORIAL VIDEOS (tap to play, nothing downloads until tap) ---------- */
+  .block-tutorials{ padding:54px 0; border-top:1px solid var(--rule); }
+  .tutorials-head{ max-width:60ch; margin:0 auto 30px; text-align:center; }
+  .tutorials-note{ margin:0; font-size:.9rem; color:var(--ivory-soft); }
+  .tutorials-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; }
+  .tutorial-card{
+    background:var(--panel); border:1px solid var(--rule); border-radius:var(--radius);
+    padding:24px; display:flex; flex-direction:column;
+  }
+  .tutorial-card h3{ font-size:1.2rem; margin:.4em 0 .4em; }
+  .tutorial-card p{ color:var(--ivory-soft); font-size:.95rem; margin:0 0 16px; }
+  .tutorial-card video{
+    width:100%; aspect-ratio:16 / 9; display:block; margin-top:auto;
+    background:var(--board-deep); border-radius:8px;
+  }
+  .tutorial-card video a{ color:var(--ivory); }
+  .phd-jump .phd-jump-btn{ color:#0F0F10; }
 
   /* ---------- VERSIONS ---------- */
   .block-versions{ padding:54px 0; border-top:1px solid var(--rule); }
@@ -500,11 +523,45 @@
     </div>
   </section>
 
+  <!-- ===================== TUTORIAL VIDEOS ===================== -->
+  <section class="block-tutorials" id="tutorials">
+    <div class="wrap">
+      <div class="tutorials-head">
+        <span class="idx">04 &mdash; TUTORIAL VIDEOS</span>
+        <h2>See the web app in action.</h2>
+        <p class="tutorials-note">Demo recorded in the web app. We skip the payment step to keep this demo safe.</p>
+      </div>
+      <div class="tutorials-grid">
+
+        <div class="tutorial-card">
+          <span class="idx">VIDEO 1 / WEB BUSINESS</span>
+          <h3>Full tutorial</h3>
+          <p>A quick tour of the web app from start to finish. Recorded on the Business plan, it shows about 90% of the features and functions.</p>
+          <video controls preload="none" playsinline>
+            <source src="https://profilehubdossier.com/videos/full-tutorial.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="https://profilehubdossier.com/videos/full-tutorial.mp4">Open the video</a>
+          </video>
+        </div>
+
+        <div class="tutorial-card">
+          <span class="idx">VIDEO 2 / WEB BUSINESS</span>
+          <h3>Export / Import / Transfer Cosmetic style</h3>
+          <p>Business plan only. See how Cosmetic Style file and records transfer between users, team members and friends.</p>
+          <video controls preload="none" playsinline>
+            <source src="https://profilehubdossier.com/videos/ex-import-transfer.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="https://profilehubdossier.com/videos/ex-import-transfer.mp4">Open the video</a>
+          </video>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
        <!-- ===================== CHOOSE YOUR VERSION ===================== -->
   <section class="block-versions" id="versions">
     <div class="wrap">
       <div class="versions-head">
-        <span class="idx">04 &mdash; CHOOSE YOUR VERSION</span>
+        <span class="idx">05 &mdash; CHOOSE YOUR VERSION</span>
         <h2>On your iPhone or in your browser.</h2>
       </div>
       <div class="versions-grid">
@@ -554,7 +611,7 @@
   <section class="block-faq" id="faq">
     <div class="wrap">
       <div class="faq-head">
-        <span class="idx">05 &mdash; FAQ SECTION</span>
+        <span class="idx">06 &mdash; FAQ SECTION</span>
         <h2>Still have questions?</h2>
       </div>
       <div class="faq-list">
@@ -682,5 +739,6 @@
   </div>
 </footer>
   <script>document.querySelectorAll('details.faq-item').forEach(function(d){ d.open = true; });</script>
+  <script src="/jump-menu.js" defer></script>
 </body>
 </html>
