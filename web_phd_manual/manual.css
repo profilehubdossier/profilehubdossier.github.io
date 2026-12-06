@@ -15,7 +15,11 @@
   --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
   --c-cosmetic: #7E57C2;
   --c-money: #2E9E6B;
-  --c-edu: #3B7DD8;
+   --c-edu: #3B7DD8;
+  /* names used by the shared jump-menu.js button */
+  --burgundy: #7E57C2;
+  --paper-deep: var(--tint);
+  --font-label: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -336,6 +340,13 @@ h3.sub.indent, .list.indent { margin-left: 70px; }
 .tag + .chev { margin-left: 0; }
 
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+/* ── Tutorial video (tap to play, nothing downloads until tap) ── */
+.tut-box { padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--tint); }
+.tut-title { margin: 0 0 4px; font-weight: 700; }
+.tut-text { margin: 0 0 12px; color: var(--soft); font-size: 0.97rem; text-wrap: pretty; }
+.tut-box video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; }
+.tut-box video a { color: #fff; }
 
 /* ── Screenshot popup ─────────────────────────────────────── */
 dialog.shot { width: min(92vw, 420px); max-height: 94vh; padding: 0; border: 0; background: transparent; color: inherit; overflow: visible; }
