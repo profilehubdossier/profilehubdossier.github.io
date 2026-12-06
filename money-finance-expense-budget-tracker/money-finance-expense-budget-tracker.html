@@ -30,8 +30,7 @@
       "description": "Track daily spending, assign costs to the people in your life, and see your top stores and items in one private, local-first money tracker.",
       "author": { "@type": "Organization", "name": "Profile Hub Dossier" },
       "publisher": { "@type": "Organization", "name": "Profile Hub Dossier" },
-      "mainEntityOfPage": "https://profilehubdossier.com/money-finance-expense-budget-tracker/money-finance-expense-budget-tracker.html",
-      "dateModified": "2026-12-01"
+      "mainEntityOfPage": "https://profilehubdossier.com/money-finance-expense-budget-tracker/money-finance-expense-budget-tracker.html"
     }
     </script>
     <script type="application/ld+json">
@@ -304,6 +303,26 @@
         </div>
     </section>
 
+    <!-- 3b2. TUTORIAL VIDEO (tap to play, nothing downloads until tap) -->
+    <section id="tutorials" class="py-20 bg-slate-50 border-b border-slate-100 scroll-mt-20">
+        <div class="max-w-3xl mx-auto px-6 lg:px-8 component-fade-in">
+            <div class="text-center mb-10">
+                <span class="text-sm font-bold tracking-wider text-emerald-600 uppercase">Tutorial video</span>
+                <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-950">See the web app in action.</h2>
+                <p class="mt-3 text-sm text-slate-500">Demo recorded in the web app. We skip the payment step to keep this demo safe.</p>
+            </div>
+            <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-slate-100">
+                <span class="text-xs font-bold tracking-wider text-emerald-600 uppercase">Video / Web Business</span>
+                <h3 class="mt-1 mb-2 text-2xl font-extrabold text-slate-950">Full tutorial</h3>
+                <p class="mb-5 text-slate-600 leading-relaxed">A quick tour of the web app from start to finish, including how to log daily spending, assign costs to people and read your Moneyflow reports. The same app also manages Education and Cosmetic profiles. Recorded on the Business plan, it shows about 90% of the features and functions.</p>
+                <video controls preload="none" playsinline class="w-full aspect-video rounded-xl bg-slate-900">
+                    <source src="https://profilehubdossier.com/videos/full-tutorial.mp4" type="video/mp4">
+                    Your browser can't play this video. <a href="https://profilehubdossier.com/videos/full-tutorial.mp4" class="text-emerald-300 underline">Open the video</a>
+                </video>
+            </div>
+        </div>
+    </section>
+
         <!-- 3c. CHOOSE YOUR VERSION -->
     <section id="versions" class="py-20 bg-white border-b border-slate-100">
         <div class="max-w-5xl mx-auto px-6 lg:px-8 component-fade-in">
@@ -513,6 +532,9 @@
         .component-fade-in { animation: fadeIn 0.6s ease-out forwards; }
         .delay-100 { animation-delay: 0.1s; }
 
+        /* colors used by the shared jump-menu.js button */
+        :root { --burgundy:#059669; --card:#ffffff; --line:#e2e8f0; --ink:#0f172a; --paper-deep:#d1fae5; }
+
         .phd-btn-row { display: flex; flex-wrap: wrap; gap: 1rem; }
         .phd-btn {
             display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
@@ -627,5 +649,6 @@
         updateCarousel();
     </script>
 
+    <script src="/jump-menu.js" defer></script>
 </body>
 </html>
