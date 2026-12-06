@@ -403,7 +403,8 @@
     tcard.appendChild(thead);
     tcard.appendChild(el("p", "intro", tut.note));
 
-        (tut.videos || []).forEach(function (vd) {
+        var trow = el("div", "tut-row");
+    (tut.videos || []).forEach(function (vd) {
       var tbox = el("div", "tut-box");
       tbox.appendChild(el("p", "tut-title", vd.title));
       tbox.appendChild(el("p", "tut-text", vd.text));
@@ -419,10 +420,7 @@
       var tlink = el("a", null, tut.open);
       tlink.href = vd.src;
       tv.appendChild(tlink);
-      tbox.appendChild(tv);
       tcard.appendChild(tbox);
-    });
-    app.appendChild(tcard);
   }
 
   T.sections.forEach(function (sec) {
