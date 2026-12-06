@@ -343,7 +343,10 @@ h3.sub.indent, .list.indent { margin-left: 70px; }
 
 /* ── Tutorial video (tap to play, nothing downloads until tap) ── */
 .tut-box { padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--tint); }
-.tut-box + .tut-box { margin-top: 14px; }
+.tut-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.tut-box { display: flex; flex-direction: column; }
+.tut-box video { margin-top: auto; }
+@media (max-width: 700px) { .tut-row { grid-template-columns: 1fr; } }
 .tut-title { margin: 0 0 4px; font-weight: 700; }
 .tut-text { margin: 0 0 12px; color: var(--soft); font-size: 0.97rem; text-wrap: pretty; }
 .tut-box video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; }
