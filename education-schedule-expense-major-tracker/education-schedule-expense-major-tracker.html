@@ -30,8 +30,7 @@
       "description": "Track tuition, schedules and learning costs for you and your loved ones in one private, local-first education tracker.",
       "author": { "@type": "Organization", "name": "Profile Hub Dossier" },
       "publisher": { "@type": "Organization", "name": "Profile Hub Dossier" },
-      "mainEntityOfPage": "https://profilehubdossier.com/education-schedule-expense-major-tracker/education-schedule-expense-major-tracker.html",
-      "dateModified": "2026-12-01"
+      "mainEntityOfPage": "https://profilehubdossier.com/education-schedule-expense-major-tracker/education-schedule-expense-major-tracker.html"
     }
     </script>
     <script type="application/ld+json">
@@ -230,6 +229,26 @@
             </p>
             <div class="pt-3">
                 <a href="https://profilehubdossier.com/" target="_blank" rel="noopener" class="phd-btn phd-btn-lg">See what else PHD can do</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2b2. TUTORIAL VIDEO (tap to play, nothing downloads until tap) -->
+    <section id="tutorials" class="py-20 bg-slate-50 border-b border-slate-100 scroll-mt-20">
+        <div class="max-w-3xl mx-auto px-6 lg:px-8 component-fade-in">
+            <div class="text-center mb-10">
+                <span class="text-sm font-bold tracking-wider text-indigo-600 uppercase">Tutorial video</span>
+                <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-950">See the web app in action.</h2>
+                <p class="mt-3 text-sm text-slate-500">Demo recorded in the web app. We skip the payment step to keep this demo safe.</p>
+            </div>
+            <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-slate-100">
+                <span class="text-xs font-bold tracking-wider text-indigo-600 uppercase">Video / Web Business</span>
+                <h3 class="mt-1 mb-2 text-2xl font-extrabold text-slate-950">Full tutorial</h3>
+                <p class="mb-5 text-slate-600 leading-relaxed">A quick tour of the web app from start to finish, including how to log education costs, schedules and reports. The same app also manages Cosmetic and Moneyflow profiles. Recorded on the Business plan, it shows about 90% of the features and functions.</p>
+                <video controls preload="none" playsinline class="w-full aspect-video rounded-xl bg-slate-900">
+                    <source src="https://profilehubdossier.com/videos/full-tutorial.mp4" type="video/mp4">
+                    Your browser can't play this video. <a href="https://profilehubdossier.com/videos/full-tutorial.mp4" class="text-indigo-300 underline">Open the video</a>
+                </video>
             </div>
         </div>
     </section>
@@ -436,6 +455,9 @@
         .component-fade-in { animation: fadeIn 0.6s ease-out forwards; }
         .delay-100 { animation-delay: 0.1s; }
 
+        /* colors used by the shared jump-menu.js button */
+        :root { --burgundy:#4f46e5; --card:#ffffff; --line:#e2e8f0; --ink:#0f172a; --paper-deep:#e0e7ff; }
+
         .phd-btn-row { display: flex; flex-wrap: wrap; gap: 1rem; }
         .phd-btn {
             display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
@@ -463,5 +485,6 @@
         }
     </style>
 
+    <script src="/jump-menu.js" defer></script>
 </body>
 </html>
