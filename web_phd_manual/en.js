@@ -35,12 +35,14 @@ window.MANUAL_TEXT = {
       {
         title: "Full tutorial",
         text: "A quick tour of the web app from start to finish. Recorded on the Business plan, it shows about 90% of the features and functions.",
-        src: "https://profilehubdossier.com/videos/full-tutorial.mp4"
-      },
+        src: "https://profilehubdossier.com/videos/full-tutorial.mp4",
+           poster: "https://profilehubdossier.com/videos/full-tutorial.webp"
+       },
       {
         title: "Export / Import / Transfer Cosmetic style",
         text: "Business plan only. See how Cosmetic Style file and records transfer between users, team members and friends.",
-        src: "https://profilehubdossier.com/videos/ex-import-transfer.mp4"
+        src: "https://profilehubdossier.com/videos/ex-import-transfer.mp4",
+         poster: "https://profilehubdossier.com/videos/ex-import-transfer.webp"
       }
     ]
   },
