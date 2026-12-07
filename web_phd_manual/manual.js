@@ -412,6 +412,7 @@
       tv.controls = true;
       tv.preload = "none";
       tv.setAttribute("playsinline", "");
+      if (vd.poster) tv.poster = vd.poster;
       var tsrc = document.createElement("source");
       tsrc.src = vd.src;
       tsrc.type = "video/mp4";
