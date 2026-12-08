@@ -200,6 +200,31 @@
   .vid{ display:block; width:100%; aspect-ratio:16 / 9; margin-top:auto; border-radius:12px; background:#000; }
   .vid-card .eyebrow{ margin-bottom:.4em; }
   .vid-card a{ color:#fff; }
+
+  .video-thumb{
+    position:relative; display:block; width:100%; aspect-ratio:16 / 9;
+    margin-top:auto; padding:0; border:0; border-radius:12px;
+    overflow:hidden; background:#000; cursor:pointer;
+  }
+  .video-thumb img{ display:block; width:100%; height:100%; object-fit:cover; }
+  .video-thumb::after{
+    content:"\25B6"; position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); width:60px; height:60px;
+    border-radius:50%; background:rgba(0,0,0,.65); color:#fff;
+    font-size:22px; line-height:60px; text-align:center;
+  }
+  .video-pop{
+    width:min(1116px, 94vw, 151vh); max-width:none; max-height:none;
+    padding:0; border:0; background:transparent; overflow:visible;
+  }
+  .video-pop::backdrop{ background:rgba(0,0,0,.8); }
+  .video-pop video{ width:100%; aspect-ratio:1116 / 626; display:block; background:#000; }
+  .video-pop button{
+    display:block; margin:0 0 8px auto; width:36px; height:36px;
+    border:0; border-radius:50%; background:#fff; color:#000;
+    font-size:22px; cursor:pointer;
+  }
+  
   /* colors for the shared jump-menu.js button */
   :root{ --burgundy:var(--accent); --paper-deep:var(--tint); }
   @media (max-width:600px){
@@ -441,7 +466,7 @@
           <ul class="checks">
                         <li>Cosmetic, Moneyflow and Education profiles</li>
             <li>Add, Edit, Summary and Manage</li>
-            <li>Class info to your device calendar (.ics file)</li> <!-- edit: new line -->
+            <li>Education profile: Class info to your device calendar (.ics file)</li> <!-- edit: new line -->
             <li>14-day free trial, payment method required</li>
           </ul>
           <a class="qbtn" href="https://app.profilehubdossier.com">Get started</a>
@@ -631,6 +656,41 @@
 
   go(0);
 })();
+</script>
+
+  <script>
+// NEW: video popup (bigger screens only, phones play as before)
+if (window.matchMedia('(min-width:700px) and (min-height:500px)').matches && window.HTMLDialogElement) {
+  document.querySelectorAll('.vid-card video').forEach(function (video) {
+    var src = video.querySelector('source').src;
+    var title = video.parentNode.querySelector('h3').textContent;
+
+    var thumb = document.createElement('button');
+    thumb.type = 'button';
+    thumb.className = 'video-thumb';
+    thumb.setAttribute('aria-label', 'Play video: ' + title);
+    var img = document.createElement('img');
+    img.src = video.getAttribute('poster');
+    img.alt = '';
+    thumb.appendChild(img);
+    video.parentNode.insertBefore(thumb, video);
+    video.style.display = 'none';
+
+    thumb.addEventListener('click', function () {
+      var pop = document.createElement('dialog');
+      pop.className = 'video-pop';
+      pop.innerHTML = '<button type="button" aria-label="Close">&times;</button><video controls playsinline></video>';
+      var player = pop.querySelector('video');
+      player.src = src;
+      pop.querySelector('button').addEventListener('click', function () { pop.close(); });
+      pop.addEventListener('click', function (e) { if (e.target === pop) pop.close(); });
+      pop.addEventListener('close', function () { player.pause(); pop.remove(); });
+      document.body.appendChild(pop);
+      pop.showModal();
+      player.play().catch(function () {});
+    });
+  });
+}
 </script>
 
 <script src="/jump-menu.js" defer></script>
