@@ -766,7 +766,8 @@
 </footer>
   <script>document.querySelectorAll('details.faq-item').forEach(function(d){ d.open = true; });</script>
 
-if (window.matchMedia('(min-width:700px) and (min-height:500px)').matches && window.HTMLDialogElement) {
+     <script>
+  if (window.matchMedia('(min-width:700px) and (min-height:500px)').matches && window.HTMLDialogElement) {
     document.querySelectorAll('.tutorial-card video').forEach(function (video) {
       var src = video.querySelector('source').src;
       var title = video.parentNode.querySelector('h3').textContent;
