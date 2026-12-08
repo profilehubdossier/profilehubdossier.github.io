@@ -182,6 +182,7 @@
                         <li class="flex gap-4">
                             <svg class="flex-shrink-0 w-7 h-7 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                             <div><strong>Calendar Ready:</strong> Tap the 3 dots beside an Education Date to put your class on your own device calendar, with the school, contact name, learning objectives, date and time. On the web, the calendar (.ics) file downloads when you tap X or Finish &amp; Sign Out. Open it to add the event, then set your reminders in your calendar.</div>
+                          </li>
                     </ul>
                 </div>
             </div>
@@ -267,7 +268,7 @@
                     <span class="text-xs font-bold tracking-wider text-indigo-600 uppercase">Web / Browser</span>
                     <h3 class="mt-1 mb-4 text-2xl font-extrabold text-slate-950">Web app</h3>
                     <ul class="mb-6 text-slate-600 divide-y divide-slate-200">
-                        <li class="py-2"><strong class="text-slate-900">Base: $3.99 USD per month</strong>, plus class info to your device calendar (.ics file)</li> <!-- edit -->
+                        <li class="py-2"><strong class="text-slate-900">Base: $3.99 USD per month</strong>, plus Education profile class info to your device calendar (.ics file)</li> <!-- edit -->
                         <li class="py-2"><strong class="text-slate-900">Business: $9.99 USD per month</strong>, adds appointments, appointment reports, business invoices and Cosmetic Style Transfer</li>
                         <li class="py-2">14-day free trial, payment method required</li>
                         <li class="py-2">Works in your browser on almost any smartphone, tablet or computer</li>
@@ -482,8 +483,69 @@
         @media (max-width: 768px) {
             .phd-btn-row .phd-btn { width: 100%; }
         }
+
+        #tutorials video { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; }
+        .video-thumb {
+            position: relative; display: block; width: 100%; aspect-ratio: 16 / 9;
+            padding: 0; border: 0; border-radius: 12px; overflow: hidden;
+            background: #000; cursor: pointer;
+        }
+        .video-thumb img { width: 100%; height: 100%; object-fit: cover; }
+        .video-thumb::after {
+            content: "\25B6"; position: absolute; top: 50%; left: 50%;
+            transform: translate(-50%, -50%); width: 60px; height: 60px;
+            border-radius: 50%; background: rgba(0,0,0,.65); color: #fff;
+            font-size: 22px; line-height: 60px; text-align: center;
+        }
+        .video-pop {
+            width: min(1116px, 94vw, 151vh); max-width: none; max-height: none;
+            margin: auto; padding: 0; border: 0; background: transparent; overflow: visible;
+        }
+        .video-pop::backdrop { background: rgba(0,0,0,.8); }
+        .video-pop video { width: 100%; aspect-ratio: 1116 / 626; display: block; background: #000; }
+        .video-pop button {
+            display: block; margin: 0 0 8px auto; width: 36px; height: 36px;
+            border: 0; border-radius: 50%; background: #fff; color: #000;
+            font-size: 22px; cursor: pointer;
+        }
+        
     </style>
 
+       <script>
+    // NEW: video popup (bigger screens only, phones play as before)
+    if (window.matchMedia('(min-width:700px) and (min-height:500px)').matches && window.HTMLDialogElement) {
+        document.querySelectorAll('#tutorials video').forEach(function (video) {
+            var src = video.querySelector('source').src;
+            var title = video.parentNode.querySelector('h3').textContent;
+
+            var thumb = document.createElement('button');
+            thumb.type = 'button';
+            thumb.className = 'video-thumb';
+            thumb.setAttribute('aria-label', 'Play video: ' + title);
+            var img = document.createElement('img');
+            img.src = video.getAttribute('poster');
+            img.alt = '';
+            thumb.appendChild(img);
+            video.parentNode.insertBefore(thumb, video);
+            video.style.display = 'none';
+
+            thumb.addEventListener('click', function () {
+                var pop = document.createElement('dialog');
+                pop.className = 'video-pop';
+                pop.innerHTML = '<button type="button" aria-label="Close">&times;</button><video controls playsinline></video>';
+                var player = pop.querySelector('video');
+                player.src = src;
+                pop.querySelector('button').addEventListener('click', function () { pop.close(); });
+                pop.addEventListener('click', function (e) { if (e.target === pop) pop.close(); });
+                pop.addEventListener('close', function () { player.pause(); pop.remove(); });
+                document.body.appendChild(pop);
+                pop.showModal();
+                player.play().catch(function () {});
+            });
+        });
+    }
+    </script>
+    
     <script src="/jump-menu.js" defer></script>
 </body>
 </html>
