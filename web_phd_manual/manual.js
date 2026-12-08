@@ -388,6 +388,52 @@
     return d;
   }
 
+  var bigScreen = window.matchMedia("(min-width:700px) and (min-height:500px)").matches && !!window.HTMLDialogElement;
+
+  if (bigScreen) {
+    var vcss = document.createElement("style");
+    vcss.textContent =
+      ".video-thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;margin-top:auto;padding:0;border:0;border-radius:12px;overflow:hidden;background:#000;cursor:pointer}" +
+      ".video-thumb img{display:block;width:100%;height:100%;object-fit:cover}" +
+      ".video-thumb::after{content:'\\25B6';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-size:22px;line-height:60px;text-align:center}" +
+      ".video-pop{width:min(1116px,94vw,151vh);max-width:none;max-height:none;margin:auto;padding:0;border:0;background:transparent;overflow:visible}" +
+      ".video-pop::backdrop{background:rgba(0,0,0,.8)}" +
+      ".video-pop video{display:block;width:100%;aspect-ratio:1116/626;background:#000}" +
+      ".video-pop button{display:block;margin:0 0 8px auto;width:36px;height:36px;border:0;border-radius:50%;background:#fff;color:#000;font-size:22px;cursor:pointer}";
+    document.head.appendChild(vcss);
+  }
+
+  function addVideoPopup(box, video, vd) {
+    var thumb = el("button", "video-thumb");
+    thumb.type = "button";
+    thumb.setAttribute("aria-label", vd.title);
+    var img = new Image();
+    img.src = vd.poster;
+    img.alt = "";
+    thumb.appendChild(img);
+    box.insertBefore(thumb, video);
+    video.style.display = "none";
+
+    thumb.addEventListener("click", function () {
+      var pop = el("dialog", "video-pop");
+      var x = el("button", null, "\u00d7");
+      x.type = "button";
+      x.setAttribute("aria-label", T.ui.close);
+      var player = document.createElement("video");
+      player.controls = true;
+      player.setAttribute("playsinline", "");
+      player.src = vd.src;
+      pop.appendChild(x);
+      pop.appendChild(player);
+      x.addEventListener("click", function () { pop.close(); });
+      pop.addEventListener("click", function (e) { if (e.target === pop) pop.close(); });
+      pop.addEventListener("close", function () { player.pause(); pop.remove(); });
+      document.body.appendChild(pop);
+      pop.showModal();
+      player.play().catch(function () {});
+    });
+  }
+  
   // ── Sections ────────────────────────────────────────────────
     // Tutorial video: first block on the page (text comes from en.js, skipped if there is none)
   if (T.tutorial) {
@@ -422,6 +468,7 @@
       tlink.href = vd.src;
       tv.appendChild(tlink);
       tbox.appendChild(tv);
+      if (bigScreen && vd.poster) addVideoPopup(tbox, tv, vd);
       trow.appendChild(tbox);
     });
     tcard.appendChild(trow);
