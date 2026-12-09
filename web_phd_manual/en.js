@@ -70,7 +70,7 @@ window.MANUAL_TEXT = {
 
   footer: {
     support: "Support:",
-    email: "support@profilehubdossier.com",
+    email: "profilehubdossier@gmail.com",
     copy: "© 2026 Profile Hub Dossier"
   },
 
